@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart-Intern | Amaliyot Platformasi 2026</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+* { font-family: 'Plus Jakarta Sans', sans-serif; }
+html { scroll-behavior: smooth; }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+.float-anim { animation: float 5s ease-in-out infinite; }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+@keyframes shake { 0%,100%{transform:translateX(0)} 30%{transform:translateX(-5px)} 70%{transform:translateX(5px)} }
+@keyframes slideIn { from{transform:translateX(100%);opacity:0} to{transform:translateX(0);opacity:1} }
+@keyframes fadeUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+.card-hover { transition: all .25s ease; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -10px rgba(0,0,0,.08); }
+.nav-item { transition: all .2s ease; cursor: pointer; }
+.nav-item.active { background: #eff6ff; color: #2563eb; }
+.nav-item:hover { background: #f8fafc; }
+.role-badge { padding: 3px 10px; border-radius: 20px; font-size: 10px; font-weight: 800; text-transform: uppercase; }
+.toast { animation: slideIn .3s ease-out; }
+.section-page { animation: fadeUp .3s ease-out; }
+#toast-container { position: fixed; top: 20px; right: 20px; z-index: 99999; }
+</style>
+</head>
+<body class="bg-white text-slate-800" style="overflow-x:hidden;">
+
+<!-- =================== LANDING PAGE =================== -->
+<div id="landingArea">
+
+<!-- NAV -->
+<nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="flex items-center gap-2.5 text-xl font-extrabold text-slate-900">
+      <!-- LOGO PLACEHOLDER: src="" ga grafik logo yo'lini kiriting -->
+    
+      <div id="logoText" class="flex items-center gap-2">
+        <div class="w-9 h-9 bg-blue-600 rounded-xl flex items-center justify-center">
+          <i class="fas fa-graduation-cap text-white text-sm"></i>
+        </div>
+        <span>Edu Amaliyot</span>
+      </div>
+    </div>
+    <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-500">
+      <a href="#features" class="hover:text-slate-800 transition">Imkoniyatlar</a>
+      <a href="#about" class="hover:text-slate-800 transition">Haqida</a>
+      <a href="https://t.me/@usmanovnaa_m/" target="_blank" class="hover:text-slate-800 transition font-extrabold text-blue-600">BOG'LANISH</a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      
+      <div class="space-y-8">
+        <h1 class="text-4xl lg:text-5xl font-black text-slate-900 leading-tight">
+          <span class="text-blue-600">BARCHA AMALIYOT MA'LUMOTLARI</span> YAGONA PLATFORMADA
+        </h1>
+        
+       
+
+        <div class="flex flex-wrap gap-4">
+          <a href="https://t.me/usmanovnaa_m/" 
+             target="_blank" 
+             class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all duration-200 bg-blue-600 rounded-xl hover:bg-blue-700 shadow-lg shadow-blue-200 hover:shadow-xl hover:-translate-y-1">
+            <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.14-.26.26-.544.26l.195-2.934 5.308-4.79c.23-.205-.05-.31-.353-.108l-6.552 4.125-2.812-.879c-.61-.19-.623-.61.127-.9l11-4.242c.51-.186.957.119.812.822z"/>
+            </svg>
+            BOG'LANISH
+          </a>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -inset-4 bg-blue-100 rounded-full blur-3xl opacity-50"></div>
+        <img src="https://img.freepik.com/free-vector/dashboard-interface-user-panel-template_52683-23323.jpg" class="rounded-3xl shadow-2xl border-8 border-white" alt="Dashboard">
+    </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="py-16 bg-white border-y border-slate-100">
+  <div class="max-w-5xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div><p class="text-4xl font-black text-blue-700">500+</p><p class="text-slate-400 text-sm mt-1 font-semibold uppercase tracking-wide">Talabalar</p></div>
+    <div><p class="text-4xl font-black text-blue-700">15+</p><p class="text-slate-400 text-sm mt-1 font-semibold uppercase tracking-wide">Hamkor Korxona</p></div>
+    <div><p class="text-4xl font-black text-blue-700">98%</p><p class="text-slate-400 text-sm mt-1 font-semibold uppercase tracking-wide">Ishga joylashish</p></div>
+    <div><p class="text-4xl font-black text-blue-700">10+</p><p class="text-slate-400 text-sm mt-1 font-semibold uppercase tracking-wide">OTM SONI</p></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="py-24 bg-slate-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <p class="text-blue-600 text-xs font-bold uppercase tracking-widest mb-3">Platforma imkoniyatlari</p>
+      <h2 class="text-4xl font-black text-slate-900">Tizim haqida</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card-hover bg-white rounded-2xl p-8 text-center border border-slate-100"><div class="w-14 h-14 bg-blue-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md shadow-blue-100"><i class="fas fa-user-graduate text-xl"></i></div><h3 class="font-bold text-slate-800 mb-2"> Amaliyotni boshqarish tizimi</h3><p class="text-slate-400 text-sm">
+ Talabalarni amaliyot joylariga biriktirish, jarayonni to‘liq nazorat qilish va boshqarish imkoniyati..</p></div>
+      <div class="card-hover bg-white rounded-2xl p-8 text-center border border-slate-100"><div class="w-14 h-14 bg-violet-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md shadow-violet-100"><i class="fas fa-file-upload text-xl"></i></div><h3 class="font-bold text-slate-800 mb-2"> Online kundalik va hisobot topshirish</h3><p class="text-slate-400 text-sm">Talabalar kundalik faoliyatini tizimga kiritadi, rahbarlar esa real vaqt rejimida tekshiradi.</p></div>
+      <div class="card-hover bg-white rounded-2xl p-8 text-center border border-slate-100"><div class="w-14 h-14 bg-emerald-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md shadow-emerald-100"><i class="fas fa-star text-xl"></i></div><h3 class="font-bold text-slate-800 mb-2">
+ Korxona va tashkilotlar</h3><p class="text-slate-400 text-sm">O’z yo’nalishiga mos talabalarni qidirish,amaliyot yoki ishga taklif qilish imkoniyatiga ega</p></div>
+      <div class="card-hover bg-white rounded-2xl p-8 text-center border border-slate-100"><div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md shadow-orange-100"><i class="fas fa-shield-alt text-xl"></i></div><h3 class="font-bold text-slate-800 mb-2"> Monitoring va statistika universitet,</h3><p class="text-slate-400 text-sm"> Fakultet, yo‘nalish va kurs kesimida to‘liq tahlil va hisobotlar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+    <div>
+      <p class="text-blue-600 text-xs font-bold uppercase tracking-widest mb-3">Nima uchun edu-amaliyot?</p>
+     
+      <div class="space-y-5">
+        <div class="flex items-start gap-4"><div class="w-10 h-10 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center shrink-0"><i class="fas fa-map-marker-alt"></i></div><div><h4 class="font-bold text-slate-800">GPS Monitoring</h4><p class="text-slate-400 text-sm mt-0.5">Real vaqtda geolokatsiya orqali davomat nazorati.</p></div></div>
+        <div class="flex items-start gap-4"><div class="w-10 h-10 bg-violet-100 text-violet-600 rounded-xl flex items-center justify-center shrink-0"><i class="fas fa-book-open"></i></div><div><h4 class="font-bold text-slate-800">Elektron Kundalik</h4><p class="text-slate-400 text-sm mt-0.5">Kunlik vazifalarni onlayn to'ldirish va tasdiqlash.</p></div></div>
+        <div class="flex items-start gap-4"><div class="w-10 h-10 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center shrink-0"><i class="fas fa-chart-line"></i></div><div><h4 class="font-bold text-slate-800">KPI Reyting</h4><p class="text-slate-400 text-sm mt-0.5">Avtomatik reyting va tavsiyanomalar shakllantirish.</p></div></div>
+        <div class="flex items-start gap-4"><div class="w-10 h-10 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center shrink-0"><i class="fas fa-certificate"></i></div><div><h4 class="font-bold text-slate-800">Sertifikat</h4><p class="text-slate-400 text-sm mt-0.5">Amaliyot yakunida avtomatik sertifikat yaratish.</p></div></div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+  <section id="/" class="py-24 bg bg-white">
+    <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100">
+      <h3 class="text-lg font-black text-slate-900 mb-5">Tizimga kim kira oladi?</h3>
+      <div class="lg:w-1/2">
+  
+  </div>
+      <div class="space-y-2.5">
+        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-100"><span class="text-2xl">👨‍🎓</span><div><p class="font-semibold text-slate-700 text-sm">Talaba</p><p class="text-xs text-slate-400">Kundalik, GPS, Hisobot</p></div></div>
+        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-100"><span class="text-2xl">👨‍🏫</span><div><p class="font-semibold text-slate-700 text-sm">O'qituvchi (Kurator)</p><p class="text-xs text-slate-400">Monitoring, Kuzatuv </p></div></div>
+        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-100"><span class="text-2xl">🧑‍💼</span><div><p class="font-semibold text-slate-700 text-sm">Amalyot raxbari (Ish joyidan)</p><p class="text-xs text-slate-400">Tasdiqlash, Kuzatuv</p></div></div>
+        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-100"><span class="text-2xl">🎓</span><div><p class="font-semibold text-slate-700 text-sm">Kafedra Mudiri</p><p class="text-xs text-slate-400">Tasdiqlash, Baholash</p></div></div>
+        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-slate-100"><span class="text-2xl">👨‍💼</span><div><p class="font-semibold text-slate-700 text-sm">Administrator</p><p class="text-xs text-slate-400">To'liq boshqaruv</p></div></div>
+      </div>
+    </div></section>
+
+
+<!-- FOOTER -->
+<footer id="contact" class="bg-slate-900 text-white pt-20 pb-10">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 mb-14">
+      <div>
+        <div class="flex items-center gap-2.5 text-xl font-extrabold mb-4"><div class="w-9 h-9 bg-blue-600 rounded-xl flex items-center justify-center"><i class="fas fa-graduation-cap text-white text-sm"></i></div>SMART-INTERN</div>
+        <p class="text-slate-400 text-sm leading-relaxed mb-6">Amaliyot jarayonini to'liq raqamlashtiruvchi zamonaviy platforma.</p>
+        <div class="space-y-3 text-slate-400 text-sm">
+          <div class="flex items-center gap-3"><i class="fas fa-phone w-4 text-slate-500"></i><span>+998 99 024 14 12</span></div>
+          <div class="flex items-center gap-3"><i class="fas fa-envelope w-4 text-slate-500"></i><span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="325b5c545d72415f5340465b5c4657405c1c4748">[email&#160;protected]</a></span></div>
+          <div class="flex items-center gap-3"><i class="fas fa-map-marker-alt w-4 text-slate-500"></i><span>Toshkent sh., Chilonzor tumani</span></div>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold text-sm mb-5 text-slate-300 uppercase tracking-wide">Havolalar</h4>
+        <ul class="space-y-3 text-slate-400 text-sm">
+          <li><a href="#features" class="hover:text-white transition">Imkoniyatlar</a></li>
+          <li><a href="#about" class="hover:text-white transition">Tizim haqida</a></li>
+          <li><a href="https://t.me/webdasturlov/" target="_blank" class="hover:text-white transition">Bog'lanish</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-sm mb-5 text-slate-300 uppercase tracking-wide">Bog'lanish</h4>
+        <p class="text-slate-400 text-sm mb-6">Savollaringiz bo'lsa, Telegram orqali murojaat qiling. Tez javob beramiz!</p>
+        <a href="https://t.me/webdasturlov/" target="_blank" class="w-full bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold py-4 rounded-xl transition active:scale-95 flex items-center justify-center gap-3 no-underline">
+          <i class="fab fa-telegram text-lg"></i> Telegram orqali bog'lanish
+        </a>
+        <div class="mt-4 space-y-3 text-slate-400 text-sm">
+          <div class="flex items-center gap-3"><i class="fas fa-phone w-4 text-slate-500"></i><span>+998 99 024 14 12</span></div>
+          <div class="flex items-center gap-3"><i class="fas fa-map-marker-alt w-4 text-slate-500"></i><span>Toshkent sh., Chilonzor tumani</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-slate-500 text-xs">
+      <span>2026 Smart-Intern Platform. Barcha huquqlar himoyalangan.</span>
+      <div class="flex gap-3">
+        <a href="https://t.me/maftunas9555@gmail.com/" target="_blank" class="w-8 h-8 bg-slate-800 hover:bg-blue-600 rounded-lg flex items-center justify-center transition"><i class="fab fa-telegram text-xs"></i></a>
+        <a href="#" class="w-8 h-8 bg-slate-800 hover:bg-blue-600 rounded-lg flex items-center justify-center transition"><i class="fab fa-instagram text-xs"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+<!-- =================== END LANDING =================== -->
+
+
+<!-- =================== DASHBOARD =================== -->
+<div id="dashboardArea" style="display:none;position:fixed;inset:0;z-index:100;" class="h-screen flex flex-col lg:flex-row overflow-hidden">
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="w-72 bg-white border-r border-slate-100 flex flex-col shrink-0 shadow-sm">
+    <div class="p-6 border-b border-slate-100">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2.5 text-lg font-black text-blue-600 cursor-pointer" onclick="goLanding()">
+          <div class="w-9 h-9 bg-blue-600 rounded-xl flex items-center justify-center"><i class="fas fa-graduation-cap text-white text-sm"></i></div>
+          SMART-INTERN
+        </div>
+        <button onclick="toggleSidebar()" class="lg:hidden text-slate-400 hover:text-slate-600"><i class="fas fa-times"></i></button>
+      </div>
+    </div>
+    <!-- User card in sidebar -->
+    <div class="p-4 mx-4 my-3 bg-slate-50 rounded-2xl border border-slate-100">
+      <div class="flex items-center gap-3">
+        <div id="sidebarAvatar" class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center text-white font-bold text-lg">U</div>
+        <div>
+          <p id="sidebarName" class="font-bold text-slate-800 text-sm">Foydalanuvchi</p>
+          <span id="sidebarRole" class="text-xs text-blue-600 font-bold uppercase">Rol</span>
+        </div>
+      </div>
+    </div>
+    <nav id="sidebarNav" class="flex-1 px-4 py-2 space-y-1 overflow-y-auto"></nav>
+    <div class="p-4 border-t border-slate-100">
+      <button onclick="goLanding()" class="w-full flex items-center justify-center gap-2 py-3 text-red-500 font-bold text-sm hover:bg-red-50 rounded-xl transition">
+        <i class="fas fa-sign-out-alt"></i> Chiqish
+      </button>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="flex-1 flex flex-col overflow-hidden">
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-100 px-6 py-4 flex justify-between items-center shrink-0">
+      <div class="flex items-center gap-3">
+        <button onclick="toggleSidebar()" class="lg:hidden w-9 h-9 bg-slate-100 rounded-xl flex items-center justify-center text-slate-500"><i class="fas fa-bars"></i></button>
+        <h2 id="pageTitle" class="text-xl font-black text-slate-900">Dashboard</h2>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="relative cursor-pointer" onclick="showToast('Yangi bildirishnomalar yo\'q','info')">
+          <i class="fas fa-bell text-lg text-slate-400"></i>
+          <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 text-white text-[9px] rounded-full flex items-center justify-center font-bold">3</span>
+        </div>
+        <div class="text-right hidden sm:block">
+          <p id="headerName" class="text-sm font-bold text-slate-800">Foydalanuvchi</p>
+          <span id="headerRole" class="role-badge bg-blue-100 text-blue-600">rol</span>
+        </div>
+        <div id="headerAvatar" class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center text-white font-bold shadow-md">U</div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <main id="mainView" class="flex-1 overflow-y-auto bg-slate-50 p-6 section-page"></main>
+  </div>
+</div>
+
+<!-- Toast container -->
+<div id="toast-container"></div>
+
+<!-- Login Modal -->
+<div id="modal" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(10,15,30,0.75);backdrop-filter:blur(10px);align-items:center;justify-content:center;padding:16px;">
+  <div id="modalBox" class="bg-white w-full max-w-md rounded-2xl shadow-2xl relative" style="opacity:0;transform:translateY(18px);transition:opacity .28s ease,transform .28s ease;">
+    <button onclick="closeModal()" class="absolute top-4 right-4 w-8 h-8 bg-slate-100 hover:bg-slate-200 text-slate-500 rounded-full flex items-center justify-center transition z-10"><i class="fas fa-times text-xs"></i></button>
+    <!-- Step 1: role -->
+    <div id="step1" class="p-6">
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-3 shadow-lg shadow-blue-200"><i class="fas fa-graduation-cap text-white text-xl"></i></div>
+        <h3 class="text-xl font-black text-slate-900">Smart-Intern</h3>
+        <p class="text-xs text-slate-400 mt-1">Rolingizni tanlang</p>
+      </div>
+      <div class="space-y-2" id="roleList"></div>
+      <p class="text-center text-slate-300 text-xs mt-5"><i class="fas fa-lock mr-1"></i>Xavfsiz va shifrlangan</p>
+    </div>
+    <!-- Step 2: login form -->
+    <div id="step2" style="display:none;" class="overflow-hidden rounded-2xl">
+      <div id="s2head" class="px-6 pt-6 pb-5">
+        <button onclick="goBack()" class="flex items-center gap-1.5 text-white/70 hover:text-white text-xs mb-4 transition"><i class="fas fa-arrow-left text-xs"></i> Orqaga</button>
+        <div class="flex items-center gap-3">
+          <span id="s2emoji" class="text-2xl"></span>
+          <div><p id="s2title" class="text-base font-bold text-white"></p><p class="text-white/50 text-xs">Tizimga kirish</p></div>
+        </div>
+      </div>
+      <div class="px-6 pb-6 bg-white space-y-3 pt-4">
+        <div><label class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">Ism Familiya</label>
+          <input id="cname" type="text" placeholder="Ali Valiyev" autocomplete="off" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-300 outline-none focus:border-blue-400 transition"></div>
+        <div><label class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">Login / Telefon</label>
+          <input id="cphone" type="text" placeholder="login yoki +998..." class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-300 outline-none focus:border-blue-400 transition"></div>
+        <div><label class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">Parol</label>
+          <input id="cpass" type="password" placeholder="••••••••" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder-slate-300 outline-none focus:border-blue-400 transition"></div>
+        <button id="sendbtn" onclick="sendContact()" class="w-full text-white text-sm font-semibold py-3 rounded-xl transition active:scale-95 flex items-center justify-center gap-2 mt-2"><i class="fas fa-sign-in-alt text-xs"></i> Tizimga kirish</button>
+        <p class="text-center text-slate-400 text-xs">Demo uchun istalgan ma'lumot kiriting</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Landing Toast -->
+<div id="ltToast" style="display:none;position:fixed;bottom:24px;right:24px;z-index:99999;transition:opacity .3s;">
+  <div id="ltMsg" class="px-5 py-3.5 rounded-xl text-white text-sm font-semibold shadow-xl max-w-xs"></div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// =============================================
+// STATE
+// =============================================
+let activeRole = 'student';
+let activeUserName = 'Foydalanuvchi';
+let selectedRole = null;
+
+// Demo data
+let systemUsers = [
+  { id:1, name:'Asilbek Abdullayev', role:'student', login:'student1', pass:'123', group:'611-21', gpa:4.5, attendance:87 },
+  { id:2, name:'Malika Orifova',     role:'student', login:'student2', pass:'123', group:'512-22', gpa:4.8, attendance:92 },
+  { id:3, name:'Sardor Olimov',      role:'student', login:'student3', pass:'123', group:'411-21', gpa:4.2, attendance:78 },
+  { id:4, name:'Guli Hamrayeva',     role:'teacher', login:'teacher1', pass:'123' },
+  { id:5, name:'Jasur Toshmatov',    role:'mentor',  login:'mentor1',  pass:'123' },
+  { id:6, name:'Nilufar Yusupova',   role:'mudir',   login:'mudir1',   pass:'123' },
+  { id:7, name:'Admin Adminov',      role:'admin',   login:'admin',    pass:'admin' }
+];
+
+let reports = [
+  { id:1, studentId:1, studentName:'Asilbek Abdullayev', date:'2026-02-01', content:'Bankning kredit bo\'limi bilan tanishib chiqdim. SWIFT tizimi haqida ma\'lumot oldim.', status:'approved', kpi:90 },
+  { id:2, studentId:2, studentName:'Malika Orifova',     date:'2026-02-01', content:'Mijozlarga xizmat ko\'rsatish tartibi bilan tanishdim. Hujjatlar rasmiylashtirish mashq qildim.', status:'pending', kpi:85 },
+  { id:3, studentId:3, studentName:'Sardor Olimov',      date:'2026-01-31', content:'IT bo\'limida server sozlamalarini o\'rgandim. Linux buyruqlari bilan ishlash imkoniyatim bo\'ldi.', status:'pending', kpi:78 }
+];
+
+let tasks = [
+  { id:1, title:'Kundalik hisobot yozish', deadline:'2026-02-05', status:'bajarildi', priority:'yuqori' },
+  { id:2, title:'Mentor bilan uchrashuv', deadline:'2026-02-06', status:'kutilmoqda', priority:'o\'rta' },
+  { id:3, title:'Yakuniy hisobot tayyorlash', deadline:'2026-02-20', status:'kutilmoqda', priority:'yuqori' },
+  { id:4, title:'PDF sertifikat olish', deadline:'2026-02-25', status:'kutilmoqda', priority:'past' }
+];
+
+let companies = [
+  { id:1, name:'Ipak Yo\'li Banki',    address:'Yunusobod, Toshkent', quota:5, filled:3, lat:41.3456, lon:69.2978 },
+  { id:2, name:'Hamkorbank ATB',       address:'Chilonzor, Toshkent', quota:3, filled:2, lat:41.2967, lon:69.2256 },
+  { id:3, name:'Agrobank',            address:'Mirzo Ulug\'bek, Toshkent', quota:4, filled:4, lat:41.3289, lon:69.3078 },
+  { id:4, name:'Xalq Banki',          address:'Shayxontohur, Toshkent', quota:8, filled:1, lat:41.3145, lon:69.2590 },
+  { id:5, name:'Anorbank',            address:'Sergeli, Toshkent', quota:6, filled:2, lat:41.2734, lon:69.2812 }
+];
+
+let messages = [
+  { id:1, from:4, to:1, text:'Asilbek, kundalik hisobotingizni ko\'rib chiqdim. Yaxshi natija!', time:'10:30', read:true },
+  { id:2, from:1, to:4, text:'Rahmat, ustoz! Ertaga davom ettiraman.', time:'10:45', read:true },
+  { id:3, from:4, to:2, text:'Malika, kredit bo\'limi bo\'yicha ko\'proq ma\'lumot yozing.', time:'11:00', read:false }
+];
+
+let nextReportId = 4;
+let nextUserId = 8;
+let selectedChatUser = null;
+
+// =============================================
+// MENU CONFIG per role
+// =============================================
+const MENUS = {
+  student: [
+    { id:'s_dashboard', name:'Bosh sahifa',     icon:'fa-home',          color:'text-blue-500' },
+    { id:'s_plan',      name:'Ish Rejasi',      icon:'fa-calendar-check',color:'text-indigo-500' },
+    { id:'s_tasks',     name:'Topshiriqlar',    icon:'fa-tasks',          color:'text-violet-500' },
+    { id:'s_daily',     name:'Kundalik',        icon:'fa-book-open',      color:'text-emerald-500' },
+    { id:'s_location',  name:'Amaliyot Joyi',   icon:'fa-map-marked-alt', color:'text-orange-500' },
+    { id:'s_docs',      name:'Hujjatlar',       icon:'fa-folder-open',    color:'text-cyan-500' },
+    { id:'s_history',   name:'Tarix',           icon:'fa-history',        color:'text-slate-500' }
+  ],
+  teacher: [
+    { id:'t_dashboard', name:'Bosh sahifa',     icon:'fa-home',           color:'text-violet-500' },
+    { id:'t_students',  name:'Talabalar',       icon:'fa-users',          color:'text-blue-500' },
+    { id:'t_reports',   name:'Hisobotlar',      icon:'fa-file-signature', color:'text-emerald-500' },
+    { id:'t_assign',    name:'Biriktirish',     icon:'fa-link',           color:'text-orange-500' },
+    { id:'t_monitor',   name:'Monitoring',      icon:'fa-desktop',        color:'text-cyan-500' },
+    { id:'t_chat',      name:'Xabarlar',        icon:'fa-comment-dots',   color:'text-indigo-500' },
+    { id:'t_docs',      name:'Mudir Hujjatlar', icon:'fa-inbox',          color:'text-slate-500' }
+  ],
+  mentor: [
+    { id:'m_dashboard', name:'Bosh sahifa',     icon:'fa-home',           color:'text-emerald-500' },
+    { id:'m_interns',   name:'Amaliyotchilar',  icon:'fa-user-graduate',  color:'text-blue-500' },
+    { id:'m_daily',     name:'Kundaliklar',     icon:'fa-book-open',      color:'text-indigo-500' },
+    { id:'m_kpi',       name:'KPI Baholash',    icon:'fa-star',           color:'text-amber-500' },
+    { id:'m_attendance',name:'Davomat',         icon:'fa-fingerprint',    color:'text-violet-500' },
+    { id:'m_cert',      name:'Sertifikat',      icon:'fa-certificate',    color:'text-orange-500' }
+  ],
+  mudir: [
+    { id:'d_dashboard', name:'Bosh sahifa',     icon:'fa-home',           color:'text-amber-500' },
+    { id:'d_stats',     name:'Statistika',      icon:'fa-chart-pie',      color:'text-blue-500' },
+    { id:'d_groups',    name:'Amaliyot Joylar', icon:'fa-building',       color:'text-emerald-500' },
+    { id:'d_reports',   name:'Monitoring',      icon:'fa-display',        color:'text-violet-500' },
+    { id:'d_send',      name:'Hujjat Yuborish', icon:'fa-paper-plane',    color:'text-cyan-500' },
+    { id:'d_rating',    name:'Reyting',         icon:'fa-trophy',         color:'text-amber-500' }
+  ],
+  admin: [
+    { id:'a_dashboard', name:'Bosh sahifa',     icon:'fa-home',           color:'text-rose-500' },
+    { id:'a_users',     name:'Foydalanuvchilar',icon:'fa-users-cog',      color:'text-blue-500' },
+    { id:'a_companies', name:'Korxonalar',      icon:'fa-building',       color:'text-emerald-500' },
+    { id:'a_logs',      name:'Tizim Loglari',   icon:'fa-history',        color:'text-slate-500' },
+    { id:'a_settings',  name:'Sozlamalar',      icon:'fa-cog',            color:'text-orange-500' }
+  ]
+};
+
+// =============================================
+// MODAL LOGIC
+// =============================================
+const ROLES = [
+  { key:'student', name:'Talaba',              sub:'Kundalik · GPS · KPI',         emoji:'👨‍🎓', c1:'#3b82f6', c2:'#1d4ed8' },
+  { key:'teacher', name:"O'qituvchi (Kurator)",sub:'Monitoring · Kuzatuv',         emoji:'👨‍🏫', c1:'#7c3aed', c2:'#5b21b6' },
+  { key:'mentor',  name:'Mentor (Ish joyidan)',sub:'Tasdiqlash · Kuzatuv',          emoji:'🧑‍💼', c1:'#059669', c2:'#047857' },
+  { key:'mudir',   name:'Kafedra Mudiri',      sub:'Tasdiqlash · Baholash',          emoji:'🎓',   c1:'#d97706', c2:'#b45309' },
+  { key:'admin',   name:'Administrator',       sub:"Tasdiqlash · Baholash · To'liq boshqaruv", emoji:'👨‍💼', c1:'#e11d48', c2:'#be123c' }
+];
+
+(function buildRoleList(){
+  const list = document.getElementById('roleList');
+  ROLES.forEach(r => {
+    const btn = document.createElement('button');
+    btn.className = 'group w-full flex items-center gap-3 p-3.5 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50 transition text-left';
+    btn.innerHTML = `<span class="text-2xl">${r.emoji}</span><div class="flex-1"><p class="text-sm font-semibold text-slate-700 group-hover:text-blue-700 transition">${r.name}</p><p class="text-xs text-slate-400">${r.sub}</p></div><i class="fas fa-chevron-right text-slate-300 group-hover:text-blue-400 text-xs transition"></i>`;
+    btn.onclick = () => { selectedRole = r; goStep2(r); };
+    list.appendChild(btn);
+  });
+})();
+
+function openModal() {
+  document.getElementById('modal').style.display = 'flex';
+  goBack();
+  setTimeout(() => { const b=document.getElementById('modalBox'); b.style.opacity='1'; b.style.transform='translateY(0)'; }, 16);
+}
+function closeModal() {
+  const b=document.getElementById('modalBox'); b.style.opacity='0'; b.style.transform='translateY(18px)';
+  setTimeout(() => document.getElementById('modal').style.display='none', 280);
+}
+function goStep2(r) {
+  const s1=document.getElementById('step1'), s2=document.getElementById('step2');
+  s1.style.opacity='0';
+  setTimeout(() => {
+    s1.style.display='none';
+    document.getElementById('s2head').style.background=`linear-gradient(135deg,${r.c1},${r.c2})`;
+    document.getElementById('s2emoji').textContent=r.emoji;
+    document.getElementById('s2title').textContent=r.name+' sifatida kirish';
+    document.getElementById('sendbtn').style.background=`linear-gradient(135deg,${r.c1},${r.c2})`;
+    document.getElementById('cname').value=''; document.getElementById('cphone').value=''; document.getElementById('cpass').value='';
+    s2.style.display='block'; s2.style.opacity='0';
+    setTimeout(() => { s2.style.opacity='1'; s2.style.transition='opacity .2s'; }, 16);
+  }, 160);
+}
+function goBack() {
+  document.getElementById('step2').style.display='none';
+  const s1=document.getElementById('step1'); s1.style.display='block'; s1.style.opacity='1';
+}
+function sendContact() {
+  const n=(document.getElementById('cname').value||'').trim();
+  if(!n) { shakeSendBtn(); showLtToast("Ismingizni kiriting",'#ef4444'); return; }
+  closeModal();
+  setTimeout(() => {
+    const role = selectedRole ? selectedRole.key : 'student';
+    enterDashboard(role, n);
+  }, 300);
+}
+function shakeSendBtn(){
+  const b=document.getElementById('sendbtn'); b.style.animation='none'; void b.offsetWidth; b.style.animation='shake .35s ease';
+}
+document.getElementById('modal').addEventListener('click', e => { if(e.target===document.getElementById('modal')) closeModal(); });
+
+// =============================================
+// LANDING UTILS
+// =============================================
+function sendFooter(){
+  const n=(document.getElementById('fName').value||'').trim();
+  const p=(document.getElementById('fPhone').value||'').trim();
+  const m=(document.getElementById('fMsg').value||'').trim();
+  if(!n||!p||!m){ showLtToast("Barcha maydonlarni to'ldiring",'#ef4444'); return; }
+  document.getElementById('fName').value=''; document.getElementById('fPhone').value=''; document.getElementById('fMsg').value='';
+  showLtToast("Xabaringiz yuborildi! Tez orada bog'lanamiz.",'#10b981');
+}
+function showLtToast(msg, color='#10b981'){
+  const el=document.getElementById('ltToast'), box=document.getElementById('ltMsg');
+  box.textContent=msg; box.style.background=color;
+  el.style.opacity='1'; el.style.display='block';
+  clearTimeout(window._lt);
+  window._lt=setTimeout(()=>{ el.style.opacity='0'; setTimeout(()=>el.style.display='none',300); },3000);
+}
+
+// =============================================
+// DASHBOARD CORE
+// =============================================
+function enterDashboard(role, name) {
+  activeRole = role; activeUserName = name;
+  document.getElementById('landingArea').style.display = 'none';
+  document.getElementById('dashboardArea').style.display = 'flex';
+  window.scrollTo(0,0);
+  // Update UI
+  const initial = name.charAt(0).toUpperCase();
+  document.getElementById('sidebarAvatar').textContent = initial;
+  document.getElementById('sidebarName').textContent = name;
+  document.getElementById('sidebarRole').textContent = role.toUpperCase();
+  document.getElementById('headerName').textContent = name;
+  document.getElementById('headerRole').textContent = roleLabel(role);
+  document.getElementById('headerAvatar').textContent = initial;
+  // Role colors
+  const colors = { student:'bg-blue-600', teacher:'bg-violet-600', mentor:'bg-emerald-600', mudir:'bg-amber-500', admin:'bg-rose-600' };
+  document.getElementById('sidebarAvatar').className = `w-10 h-10 ${colors[role]} rounded-xl flex items-center justify-center text-white font-bold text-lg`;
+  document.getElementById('headerAvatar').className = `w-10 h-10 ${colors[role]} rounded-xl flex items-center justify-center text-white font-bold shadow-md`;
+  buildSidebar();
+  // Default page
+  const defaults = { student:'s_dashboard', teacher:'t_dashboard', mentor:'m_dashboard', mudir:'d_dashboard', admin:'a_dashboard' };
+  renderPage(defaults[role]);
+}
+
+function goLanding(){
+  document.getElementById('dashboardArea').style.display='none';
+  document.getElementById('landingArea').style.display='block';
+  window.scrollTo(0,0);
+}
+function roleLabel(r){ return {student:'Talaba',teacher:"O'qituvchi",mentor:'Mentor',mudir:'Kafedra Mudiri',admin:'Administrator'}[r]||r; }
+
+function toggleSidebar(){
+  const s=document.getElementById('sidebar');
+  s.classList.toggle('hidden');
+}
+
+function buildSidebar(){
+  const nav = document.getElementById('sidebarNav');
+  const menu = MENUS[activeRole] || [];
+  nav.innerHTML = menu.map((item,i) => `
+    <div onclick="navClick(this,'${item.id}')" data-page="${item.id}"
+         class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold text-slate-600 ${i===0?'active':''}">
+      <i class="fas ${item.icon} w-5 ${item.color}"></i>
+      <span>${item.name}</span>
+    </div>
+  `).join('');
+}
+
+function navClick(el, pageId){
+  document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
+  el.classList.add('active');
+  renderPage(pageId);
+  if(window.innerWidth < 1024) document.getElementById('sidebar').classList.add('hidden');
+}
+
+function showToast(msg, type='success'){
+  const container = document.getElementById('toast-container');
+  const colors = { success:'bg-emerald-500', error:'bg-red-500', info:'bg-blue-500', warning:'bg-amber-500' };
+  const icons = { success:'fa-check-circle', error:'fa-exclamation-circle', info:'fa-info-circle', warning:'fa-exclamation-triangle' };
+  const t = document.createElement('div');
+  t.className = `toast ${colors[type]||'bg-emerald-500'} text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-2 text-sm font-semibold mb-2 min-w-[200px]`;
+  t.innerHTML = `<i class="fas ${icons[type]||'fa-check-circle'}"></i><span>${msg}</span>`;
+  container.appendChild(t);
+  setTimeout(()=>{ t.style.opacity='0'; t.style.transition='opacity .4s'; setTimeout(()=>t.remove(),400); }, 3000);
+}
+
+function confirmModal(msg, onYes){
+  const m = document.createElement('div');
+  m.style.cssText='position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px;';
+  m.innerHTML=`<div class="bg-white rounded-2xl p-6 max-w-sm w-full shadow-2xl"><p class="font-bold text-slate-800 mb-5 text-center">${msg}</p><div class="flex gap-3"><button id="cNo" class="flex-1 py-3 bg-slate-100 text-slate-700 rounded-xl font-bold text-sm hover:bg-slate-200 transition">Bekor</button><button id="cYes" class="flex-1 py-3 bg-red-500 text-white rounded-xl font-bold text-sm hover:bg-red-600 transition">Ha, tasdiqlash</button></div></div>`;
+  document.body.appendChild(m);
+  m.querySelector('#cNo').onclick=()=>m.remove();
+  m.querySelector('#cYes').onclick=()=>{ m.remove(); onYes(); };
+}
+
+// =============================================
+// PAGE RENDERER
+// =============================================
+function renderPage(pageId){
+  const view = document.getElementById('mainView');
+  const titleEl = document.getElementById('pageTitle');
+  view.className = 'flex-1 overflow-y-auto bg-slate-50 p-6 section-page';
+  void view.offsetWidth; // trigger reflow for animation
+
+  // find title
+  const menu = MENUS[activeRole]||[];
+  const menuItem = menu.find(m=>m.id===pageId);
+  if(menuItem) titleEl.textContent = menuItem.name;
+
+  switch(pageId){
+    // ============ STUDENT ============
+    case 's_dashboard': renderStudentDashboard(view); break;
+    case 's_plan':      renderStudentPlan(view); break;
+    case 's_tasks':     renderStudentTasks(view); break;
+    case 's_daily':     renderStudentDaily(view); break;
+    case 's_location':  renderStudentLocation(view); break;
+    case 's_docs':      renderStudentDocs(view); break;
+    case 's_history':   renderStudentHistory(view); break;
+    // ============ TEACHER ============
+    case 't_dashboard': renderTeacherDashboard(view); break;
+    case 't_students':  renderTeacherStudents(view); break;
+    case 't_reports':   renderTeacherReports(view); break;
+    case 't_assign':    renderTeacherAssign(view); break;
+    case 't_monitor':   renderTeacherMonitor(view); break;
+    case 't_chat':      renderTeacherChat(view); break;
+    case 't_docs':      renderTeacherDocs(view); break;
+    // ============ MENTOR ============
+    case 'm_dashboard': renderMentorDashboard(view); break;
+    case 'm_interns':   renderMentorInterns(view); break;
+    case 'm_daily':     renderMentorDaily(view); break;
+    case 'm_kpi':       renderMentorKpi(view); break;
+    case 'm_attendance':renderMentorAttendance(view); break;
+    case 'm_cert':      renderMentorCert(view); break;
+    // ============ MUDIR ============
+    case 'd_dashboard': renderMudirDashboard(view); break;
+    case 'd_stats':     renderMudirStats(view); break;
+    case 'd_groups':    renderMudirGroups(view); break;
+    case 'd_reports':   renderMudirReports(view); break;
+    case 'd_send':      renderMudirSend(view); break;
+    case 'd_rating':    renderMudirRating(view); break;
+    // ============ ADMIN ============
+    case 'a_dashboard': renderAdminDashboard(view); break;
+    case 'a_users':     renderAdminUsers(view); break;
+    case 'a_companies': renderAdminCompanies(view); break;
+    case 'a_logs':      renderAdminLogs(view); break;
+    case 'a_settings':  renderAdminSettings(view); break;
+    default: view.innerHTML=`<div class="card bg-white p-8 text-center text-slate-400"><i class="fas fa-tools text-4xl mb-4"></i><p>Bu sahifa ishlab chiqilmoqda...</p></div>`;
+  }
+}
+
+// =============================================
+// REUSABLE COMPONENTS
+// =============================================
+function statCard(icon, iconBg, label, value, sub='', subColor='text-slate-400'){
+  return `<div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+    <div class="flex items-start justify-between mb-3">
+      <div class="w-11 h-11 ${iconBg} rounded-xl flex items-center justify-center text-white text-lg shadow-sm">${icon}</div>
+    </div>
+    <p class="text-2xl font-black text-slate-900">${value}</p>
+    <p class="text-xs font-bold text-slate-400 uppercase tracking-wide mt-0.5">${label}</p>
+    ${sub?`<p class="text-xs ${subColor} mt-1">${sub}</p>`:''}
+  </div>`;
+}
+
+function sectionHeader(title, btnHtml=''){
+  return `<div class="flex items-center justify-between mb-6"><h3 class="text-lg font-black text-slate-900">${title}</h3>${btnHtml}</div>`;
+}
+
+function emptyState(icon, text){
+  return `<div class="text-center py-16 text-slate-400"><i class="fas ${icon} text-4xl mb-3 opacity-30"></i><p class="text-sm font-semibold">${text}</p></div>`;
+}
+
+function statusBadge(status){
+  const map = {
+    'approved':'bg-emerald-100 text-emerald-700',
+    'pending':'bg-amber-100 text-amber-700',
+    'rejected':'bg-red-100 text-red-700',
+    'Keldi':'bg-emerald-100 text-emerald-700',
+    'Kutilmoqda':'bg-amber-100 text-amber-700',
+    'bajarildi':'bg-emerald-100 text-emerald-700',
+    'kutilmoqda':'bg-amber-100 text-amber-700'
+  };
+  const labels = { approved:'Tasdiqlandi', pending:'Kutilmoqda', rejected:'Rad etildi', Keldi:'Keldi', Kutilmoqda:'Kutilmoqda', bajarildi:'Bajarildi', kutilmoqda:'Kutilmoqda' };
+  return `<span class="px-3 py-1 rounded-full text-xs font-bold ${map[status]||'bg-slate-100 text-slate-600'}">${labels[status]||status}</span>`;
+}
+
+// =============================================
+// STUDENT PAGES
+// =============================================
+function renderStudentDashboard(view){
+  const students = systemUsers.filter(u=>u.role==='student');
+  const me = students.find(u=>u.name===activeUserName) || { gpa:4.5, attendance:87, group:'611-21' };
+  view.innerHTML = `
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+    ${statCard('<i class="fas fa-user-graduate"></i>','bg-blue-600','Mening GPA',me.gpa,'','text-blue-500')}
+    ${statCard('<i class="fas fa-calendar-check"></i>','bg-emerald-600','Davomat',me.attendance+'%','Kechagi holat','text-emerald-500')}
+    ${statCard('<i class="fas fa-tasks"></i>','bg-violet-600','Topshiriqlar',tasks.length,'ta jami')}
+    ${statCard('<i class="fas fa-file-alt"></i>','bg-amber-500','Hisobotlar',reports.filter(r=>r.studentName===activeUserName).length,'ta topshirilgan')}
+  </div>
+  <div class="grid lg:grid-cols-3 gap-6">
+    <div class="lg:col-span-2 bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      ${sectionHeader('Bugungi Topshiriqlar')}
+      <div class="space-y-3">
+        ${tasks.slice(0,3).map(t=>`
+          <div class="flex items-center justify-between p-4 bg-slate-50 rounded-xl">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-lg flex items-center justify-center ${t.status==='bajarildi'?'bg-emerald-100 text-emerald-600':'bg-amber-100 text-amber-600'}">
+                <i class="fas ${t.status==='bajarildi'?'fa-check':'fa-clock'} text-xs"></i>
+              </div>
+              <div><p class="font-bold text-slate-800 text-sm">${t.title}</p><p class="text-xs text-slate-400">Muddat: ${t.deadline}</p></div>
+            </div>
+            ${statusBadge(t.status)}
+          </div>`).join('')}
+      </div>
+      <button onclick="navTo('s_tasks')" class="mt-4 w-full py-3 bg-slate-50 hover:bg-blue-50 text-blue-600 font-bold text-sm rounded-xl transition">Barcha topshiriqlar →</button>
+    </div>
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm flex flex-col">
+      ${sectionHeader('GPS Davomat')}
+      <div class="flex-1 flex flex-col items-center justify-center text-center">
+        <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center text-white text-3xl mb-4 shadow-lg shadow-blue-200">
+          <i class="fas fa-fingerprint"></i>
+        </div>
+        <p class="text-sm text-slate-500 mb-5">Hozirgi joylashuvingiz tekshiriladi</p>
+        <button onclick="checkGPS()" class="w-full bg-slate-900 hover:bg-blue-700 text-white font-bold py-3 rounded-xl transition active:scale-95">
+          <i class="fas fa-map-pin mr-2"></i>Tasdiqlash
+        </button>
+        <p id="gpsStatus" class="text-xs text-slate-400 mt-3 italic">Kutilmoqda...</p>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderStudentPlan(view){
+  const weeks = [
+    { week:1, title:'Korxona tuzilmasi bilan tanishish', desc:'Xavfsizlik texnikasi, korxona qoidalari, rahbariyat bilan tanishish', status:'done' },
+    { week:2, title:'Asosiy bo\'lim faoliyati', desc:'Bo\'lim xodimlari bilan ishlash, hujjat aylanishini o\'rganish', status:'done' },
+    { week:3, title:'Amaliy mashg\'ulotlar', desc:'Mijozlarga xizmat ko\'rsatish, tizimlar bilan ishlash', status:'active' },
+    { week:4, title:'Mustaqil loyiha', desc:'Berilgan vazifani bajarish va hisobot tayyorlash', status:'pending' }
+  ];
+  const statusMap = { done:'bg-emerald-100 border-emerald-300 text-emerald-700', active:'bg-blue-100 border-blue-300 text-blue-700', pending:'bg-slate-100 border-slate-200 text-slate-500' };
+  const iconMap = { done:'fa-check-circle text-emerald-500', active:'fa-spinner fa-spin text-blue-500', pending:'fa-circle text-slate-300' };
+  view.innerHTML = `
+  <div class="max-w-3xl mx-auto">
+    <div class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl p-6 mb-6 text-white shadow-lg">
+      <p class="text-sm opacity-80 mb-1">Amaliyot joyi</p>
+      <h3 class="text-xl font-black">Ipak Yo'li Banki — Kredit bo'limi</h3>
+      <p class="text-sm opacity-70 mt-1">20.01.2026 — 20.02.2026 (30 kun)</p>
+      <div class="mt-4 bg-white/20 rounded-xl p-3 flex gap-6 text-sm">
+        <div><p class="opacity-70 text-xs">Mentor</p><p class="font-bold">Jasur Toshmatov</p></div>
+        <div><p class="opacity-70 text-xs">Kurator</p><p class="font-bold">Guli Hamrayeva</p></div>
+      </div>
+    </div>
+    <div class="space-y-4">
+      ${weeks.map(w=>`
+      <div class="bg-white rounded-2xl p-5 border ${statusMap[w.status]} border shadow-sm">
+        <div class="flex items-start gap-4">
+          <i class="fas ${iconMap[w.status]} text-xl mt-0.5"></i>
+          <div class="flex-1">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-black text-slate-400 uppercase">${w.week}-hafta</span>
+              ${w.status==='active'?'<span class="text-xs bg-blue-600 text-white px-2 py-0.5 rounded-full font-bold">Joriy</span>':''}
+            </div>
+            <h4 class="font-black text-slate-800 mb-1">${w.title}</h4>
+            <p class="text-sm text-slate-500">${w.desc}</p>
+          </div>
+        </div>
+      </div>`).join('')}
+    </div>
+  </div>`;
+}
+
+function renderStudentTasks(view){
+  view.innerHTML = `
+  <div class="flex gap-3 mb-6">
+    <button onclick="filterTasks('all',this)" class="px-4 py-2 bg-blue-600 text-white rounded-xl text-xs font-black uppercase shadow task-filter-btn">Hammasi</button>
+    <button onclick="filterTasks('bajarildi',this)" class="px-4 py-2 bg-white text-slate-500 rounded-xl text-xs font-black uppercase border task-filter-btn">Bajarildi</button>
+    <button onclick="filterTasks('kutilmoqda',this)" class="px-4 py-2 bg-white text-slate-500 rounded-xl text-xs font-black uppercase border task-filter-btn">Kutilmoqda</button>
+  </div>
+  <div id="taskList" class="space-y-3"></div>`;
+  renderTaskList('all');
+}
+
+function renderTaskList(filter){
+  const list = document.getElementById('taskList');
+  if(!list) return;
+  const filtered = filter==='all' ? tasks : tasks.filter(t=>t.status===filter);
+  const priorityColor = { yuqori:'text-red-500 bg-red-50', "o'rta":'text-amber-500 bg-amber-50', past:'text-slate-400 bg-slate-50' };
+  list.innerHTML = filtered.map(t=>`
+    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm flex items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <button onclick="toggleTask(${t.id})" class="w-10 h-10 rounded-xl border-2 flex items-center justify-center transition ${t.status==='bajarildi'?'bg-emerald-500 border-emerald-500 text-white':'border-slate-200 hover:border-blue-400'}">
+          ${t.status==='bajarildi'?'<i class="fas fa-check text-sm"></i>':''}
+        </button>
+        <div>
+          <p class="font-bold text-slate-800 ${t.status==='bajarildi'?'line-through text-slate-400':''}">${t.title}</p>
+          <div class="flex items-center gap-3 mt-1">
+            <span class="text-xs text-slate-400"><i class="fas fa-calendar mr-1"></i>${t.deadline}</span>
+            <span class="text-xs px-2 py-0.5 rounded-full font-bold ${priorityColor[t.priority]||'text-slate-400 bg-slate-50'}">${t.priority}</span>
+          </div>
+        </div>
+      </div>
+      ${statusBadge(t.status)}
+    </div>`).join('') || emptyState('fa-check-double','Topshiriqlar yo\'q');
+}
+
+window.filterTasks = (f,btn) => {
+  document.querySelectorAll('.task-filter-btn').forEach(b=>{ b.className='px-4 py-2 bg-white text-slate-500 rounded-xl text-xs font-black uppercase border task-filter-btn'; });
+  btn.className='px-4 py-2 bg-blue-600 text-white rounded-xl text-xs font-black uppercase shadow task-filter-btn';
+  renderTaskList(f);
+};
+window.toggleTask = (id) => {
+  const t=tasks.find(t=>t.id===id);
+  if(t){ t.status=t.status==='bajarildi'?'kutilmoqda':'bajarildi'; renderTaskList('all'); showToast(t.status==='bajarildi'?'Topshiriq bajarildi!':'Topshiriq qaytarildi','success'); }
+};
+
+function renderStudentDaily(view){
+  view.innerHTML = `
+  <div class="max-w-3xl mx-auto space-y-6">
+    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 border border-blue-100">
+      <h3 class="font-black text-slate-900 mb-4 flex items-center gap-2"><i class="fas fa-pen-fancy text-blue-600"></i> Bugun qilingan ishlar</h3>
+      <textarea id="dailyTask" rows="4" placeholder="Bugun qanday ishlar bajardingiz? Batafsil yozing..." class="w-full p-4 rounded-xl border border-blue-200 bg-white outline-none focus:ring-2 focus:ring-blue-400 text-sm resize-none"></textarea>
+      <div class="flex gap-3 mt-3">
+        <input id="dailySkill" type="text" placeholder="O'rganilgan ko'nikma (masalan: SQL, Excel)" class="flex-1 p-3 rounded-xl border border-blue-200 bg-white outline-none focus:ring-2 focus:ring-blue-400 text-sm">
+        <button onclick="submitDaily()" class="px-6 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl transition active:scale-95 text-sm">
+          <i class="fas fa-save mr-1"></i>Saqlash
+        </button>
+      </div>
+    </div>
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h4 class="font-black text-slate-900 mb-4">Avvalgi kundaliklar</h4>
+      <div class="space-y-3">
+        ${reports.filter(r=>r.studentName===activeUserName).length===0
+          ? emptyState('fa-book','Hali kundaliklar yo\'q')
+          : reports.filter(r=>r.studentName===activeUserName).map(r=>`
+          <div class="p-4 bg-slate-50 rounded-xl border-l-4 ${r.status==='approved'?'border-emerald-400':'border-amber-400'}">
+            <div class="flex justify-between items-start mb-2">
+              <span class="text-xs font-bold text-slate-400">${r.date}</span>
+              ${statusBadge(r.status)}
+            </div>
+            <p class="text-sm text-slate-700">${r.content}</p>
+          </div>`).join('')
+        }
+      </div>
+    </div>
+  </div>`;
+}
+
+window.submitDaily = () => {
+  const text = document.getElementById('dailyTask').value.trim();
+  const skill = document.getElementById('dailySkill').value.trim();
+  if(!text){ showToast("Hisobot matnini kiriting",'error'); return; }
+  const today = new Date().toISOString().split('T')[0];
+  reports.push({ id:nextReportId++, studentId:1, studentName:activeUserName, date:today, content:text+(skill?` | Ko'nikma: ${skill}`:''), status:'pending', kpi:80 });
+  showToast('Kundalik saqlandi va o\'qituvchiga yuborildi!');
+  renderPage('s_daily');
+};
+
+function renderStudentLocation(view){
+  const statusColor = c => c > 0 ? 'text-emerald-600 bg-emerald-50 border-emerald-200' : 'text-red-600 bg-red-50 border-red-200';
+  view.innerHTML = `
+  <p class="text-sm text-slate-500 mb-5">O'zingizga mos yo'nalish va bo'sh joyga murojaat qiling:</p>
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+    ${companies.map(c=>{
+      const free = c.quota - c.filled;
+      return `
+      <div class="bg-white rounded-2xl p-5 border-2 border-transparent hover:border-blue-400 shadow-sm hover:shadow-md transition cursor-pointer group" onclick="applyLocation(${c.id})">
+        <div class="flex justify-between items-start mb-4">
+          <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 text-xl group-hover:bg-blue-600 group-hover:text-white transition"><i class="fas fa-university"></i></div>
+          <span class="text-xs font-bold px-2 py-1 rounded-full border ${statusColor(free)}">${free>0?`Bo'sh: ${free}`:' To\'lgan'}</span>
+        </div>
+        <h4 class="font-black text-slate-800 mb-1">${c.name}</h4>
+        <p class="text-xs text-slate-400 mb-3"><i class="fas fa-map-marker-alt mr-1"></i>${c.address}</p>
+        <div class="w-full bg-slate-100 rounded-full h-1.5 mb-3">
+          <div class="bg-blue-500 h-1.5 rounded-full" style="width:${Math.round(c.filled/c.quota*100)}%"></div>
+        </div>
+        <button class="w-full py-2.5 bg-slate-50 text-slate-400 group-hover:bg-blue-600 group-hover:text-white rounded-xl text-xs font-black uppercase transition">Ariza topshirish</button>
+      </div>`;
+    }).join('')}
+  </div>`;
+}
+
+window.applyLocation = (id) => {
+  const c = companies.find(x=>x.id===id);
+  if(!c) return;
+  if(c.quota <= c.filled){ showToast('Bu korxonada bo\'sh joy yo\'q!','error'); return; }
+  confirmModal(`"${c.name}"ga ariza topshirasizmi?`, ()=>{
+    c.filled++;
+    showToast(`Ariza "${c.name}"ga yuborildi! O'qituvchi tasdiqlashini kuting.`);
+    renderPage('s_location');
+  });
+};
+
+function renderStudentDocs(view){
+  view.innerHTML = `
+  <div class="grid lg:grid-cols-5 gap-6">
+    <div class="lg:col-span-2 bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-5">Yangi Hujjat Topshirish</h3>
+      <div class="space-y-4">
+        <div>
+          <label class="text-xs font-bold text-slate-400 uppercase">Hujjat Turi</label>
+          <select id="docType" class="mt-1 w-full bg-slate-50 border border-slate-200 rounded-xl p-3 outline-none text-sm">
+            <option>Amaliyot Yo'llanmasi</option><option>Uch tomonlama shartnoma</option><option>Yakuniy hisobot</option><option>Tugallangan kundalik</option>
+          </select>
+        </div>
+        <div>
+          <label class="text-xs font-bold text-slate-400 uppercase">Fayl (PDF/DOCX)</label>
+          <div class="mt-1 border-2 border-dashed border-slate-200 rounded-xl p-6 text-center hover:border-blue-400 transition cursor-pointer" onclick="document.getElementById('docFile').click()">
+            <i class="fas fa-cloud-upload-alt text-3xl text-slate-300 mb-2"></i>
+            <p class="text-sm text-slate-500" id="docFileName">Faylni tanlang yoki tashlang</p>
+            <input type="file" id="docFile" class="hidden" accept=".pdf,.doc,.docx" onchange="document.getElementById('docFileName').textContent=this.files[0]?.name||'Fayl tanlanmagan'">
+          </div>
+        </div>
+        <button onclick="submitDoc()" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-xl font-bold text-sm transition active:scale-95">
+          <i class="fas fa-upload mr-2"></i>Topshirish
+        </button>
+      </div>
+    </div>
+    <div class="lg:col-span-3 bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-5">Hujjatlar Holati</h3>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead><tr class="text-xs text-slate-400 uppercase border-b border-slate-100"><th class="pb-3 text-left px-2">Hujjat</th><th class="pb-3 text-left px-2">Sana</th><th class="pb-3 text-left px-2">Holat</th></tr></thead>
+          <tbody id="docsBody">
+            <tr class="border-b border-slate-50"><td class="py-3 px-2 font-semibold">Amaliyot Yo'llanmasi</td><td class="py-3 px-2 text-slate-400">20.01.2026</td><td class="py-3 px-2">${statusBadge('approved')}</td></tr>
+            <tr class="border-b border-slate-50"><td class="py-3 px-2 font-semibold">Shartnoma</td><td class="py-3 px-2 text-slate-400">21.01.2026</td><td class="py-3 px-2">${statusBadge('pending')}</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>`;
+}
+
+window.submitDoc = () => {
+  const file = document.getElementById('docFile').files[0];
+  const type = document.getElementById('docType').value;
+  if(!file){ showToast('Faylni tanlang!','error'); return; }
+  showToast(`"${type}" muvaffaqiyatli topshirildi!`);
+  document.getElementById('docsBody').insertAdjacentHTML('beforeend',`<tr class="border-b border-slate-50"><td class="py-3 px-2 font-semibold">${type}</td><td class="py-3 px-2 text-slate-400">${new Date().toLocaleDateString('uz-UZ')}</td><td class="py-3 px-2">${statusBadge('pending')}</td></tr>`);
+};
+
+function renderStudentHistory(view){
+  view.innerHTML = `
+  <div class="max-w-2xl mx-auto space-y-4">
+    <div class="bg-white rounded-2xl p-6 border-l-4 border-blue-500 shadow-sm">
+      <div class="flex items-center gap-4 mb-4">
+        <div class="w-14 h-16 bg-blue-50 rounded-xl flex items-center justify-center border-t-4 border-blue-500 text-blue-600 text-2xl"><i class="fas fa-file-alt"></i></div>
+        <div>
+          <h4 class="font-black text-slate-800 text-lg">Ipak Yo'li Banki</h4>
+          <p class="text-sm text-blue-600 font-bold">Kredit bo'limi</p>
+          <p class="text-xs text-slate-400 mt-0.5">20.01.2026 — 20.02.2026 (30 kun)</p>
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <div class="bg-slate-50 rounded-xl p-3 text-center"><p class="text-xs text-slate-400 uppercase font-bold">KPI</p><p class="text-xl font-black text-blue-600">88%</p></div>
+        <div class="bg-slate-50 rounded-xl p-3 text-center"><p class="text-xs text-slate-400 uppercase font-bold">Davomat</p><p class="text-xl font-black text-emerald-600">87%</p></div>
+        <div class="bg-slate-50 rounded-xl p-3 text-center"><p class="text-xs text-slate-400 uppercase font-bold">Holat</p><p class="text-sm font-black text-emerald-600 mt-1">✓ Yakunlandi</p></div>
+      </div>
+    </div>
+    ${emptyState('fa-history','Boshqa amaliyotlar tarixibu yerda ko\'rinadi')}
+  </div>`;
+}
+
+// =============================================
+// TEACHER PAGES
+// =============================================
+function renderTeacherDashboard(view){
+  const myStudents = systemUsers.filter(u=>u.role==='student');
+  const myReports = reports;
+  view.innerHTML = `
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+    ${statCard('<i class="fas fa-users"></i>','bg-violet-600','Talabalarim',myStudents.length,'ta biriktirилган','text-violet-500')}
+    ${statCard('<i class="fas fa-file-alt"></i>','bg-blue-600','Hisobotlar',myReports.length,'ta jami')}
+    ${statCard('<i class="fas fa-clock"></i>','bg-amber-500','Kutilmoqda',myReports.filter(r=>r.status==='pending').length,'ta')}
+    ${statCard('<i class="fas fa-check-circle"></i>','bg-emerald-600','Tasdiqlangan',myReports.filter(r=>r.status==='approved').length,'ta')}
+  </div>
+  <div class="grid lg:grid-cols-2 gap-6">
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      ${sectionHeader('Talabalar holati')}
+      <div class="space-y-3">
+        ${myStudents.map(s=>`
+          <div class="flex items-center justify-between p-3 bg-slate-50 rounded-xl">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 bg-violet-100 text-violet-600 rounded-xl flex items-center justify-center font-bold text-sm">${s.name.charAt(0)}</div>
+              <div><p class="font-bold text-sm text-slate-800">${s.name}</p><p class="text-xs text-slate-400">${s.group||'—'}</p></div>
+            </div>
+            <div class="text-right"><p class="text-xs font-bold text-emerald-500">GPA: ${s.gpa||'—'}</p><p class="text-xs text-slate-400">Davomat: ${s.attendance||'—'}%</p></div>
+          </div>`).join('')}
+      </div>
+    </div>
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      ${sectionHeader('Yangi hisobotlar (Kuzatuv)')}
+      <div class="space-y-3">
+        ${reports.filter(r=>r.status==='pending').map(r=>`
+          <div class="p-4 bg-amber-50 border border-amber-200 rounded-xl">
+            <div class="flex justify-between mb-2"><p class="font-bold text-sm text-slate-800">${r.studentName}</p><span class="text-xs text-slate-400">${r.date}</span></div>
+            <p class="text-xs text-slate-600 mb-2">${r.content.substring(0,80)}...</p>
+            <p class="text-xs text-amber-600 font-bold"><i class="fas fa-eye mr-1"></i>Kafedra mudiri tasdiqlashini kuting</p>
+          </div>`).join('') || emptyState('fa-check-double','Kutilayotgan hisobotlar yo\'q')}
+      </div>
+    </div>
+  </div>`;
+}
+
+window.approveReport = (id) => {
+  const r=reports.find(x=>x.id===id); if(r){ r.status='approved'; showToast('Hisobot tasdiqlandi!'); renderPage('t_dashboard'); }
+};
+window.rejectReport = (id) => {
+  const r=reports.find(x=>x.id===id); if(r){ r.status='rejected'; showToast('Hisobot rad etildi','warning'); renderPage('t_dashboard'); }
+};
+
+function renderTeacherStudents(view){
+  const students = systemUsers.filter(u=>u.role==='student');
+  view.innerHTML = `
+  <div class="mb-4 flex gap-3">
+    <input type="text" id="stuSearch" oninput="filterStudentTable()" placeholder="Ism yoki guruh bo'yicha qidirish..." class="flex-1 bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-violet-400">
+  </div>
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+    <table class="w-full text-sm">
+      <thead class="bg-slate-50 text-xs text-slate-400 uppercase border-b border-slate-100">
+        <tr><th class="p-4 text-left">Talaba</th><th class="p-4 text-left">Guruh</th><th class="p-4 text-left">GPA</th><th class="p-4 text-left">Davomat</th><th class="p-4 text-left">Amaliyot joyi</th><th class="p-4 text-left">Amal</th></tr>
+      </thead>
+      <tbody id="stuTableBody">
+        ${students.map(s=>`
+          <tr class="border-b border-slate-50 hover:bg-slate-50 transition">
+            <td class="p-4"><div class="flex items-center gap-3"><div class="w-9 h-9 bg-violet-100 text-violet-600 rounded-xl flex items-center justify-center font-bold">${s.name.charAt(0)}</div><span class="font-bold">${s.name}</span></div></td>
+            <td class="p-4 text-slate-500">${s.group||'—'}</td>
+            <td class="p-4"><span class="font-bold text-blue-600">${s.gpa||'—'}</span></td>
+            <td class="p-4">
+              <div class="flex items-center gap-2"><div class="w-16 bg-slate-100 rounded-full h-1.5"><div class="bg-emerald-500 h-1.5 rounded-full" style="width:${s.attendance||0}%"></div></div><span class="text-xs font-bold">${s.attendance||0}%</span></div>
+            </td>
+            <td class="p-4 text-slate-500">Ipak Yo'li Banki</td>
+            <td class="p-4">
+              <button onclick="openStudentDetail(${s.id})" class="px-3 py-1.5 bg-violet-50 text-violet-600 hover:bg-violet-100 rounded-lg text-xs font-bold transition"><i class="fas fa-eye mr-1"></i>Ko'rish</button>
+            </td>
+          </tr>`).join('')}
+      </tbody>
+    </table>
+  </div>`;
+}
+
+window.filterStudentTable = () => {
+  const q = document.getElementById('stuSearch').value.toLowerCase();
+  document.querySelectorAll('#stuTableBody tr').forEach(row => {
+    row.style.display = row.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+};
+window.openStudentDetail = (id) => {
+  const s=systemUsers.find(u=>u.id===id); if(!s) return;
+  const myRep = reports.filter(r=>r.studentId===id);
+  const m=document.createElement('div');
+  m.style.cssText='position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px;';
+  m.innerHTML=`<div class="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl max-h-[80vh] overflow-y-auto">
+    <div class="flex items-center gap-4 mb-6"><div class="w-14 h-14 bg-violet-600 text-white rounded-2xl flex items-center justify-center text-2xl font-black">${s.name.charAt(0)}</div><div><h3 class="text-lg font-black">${s.name}</h3><p class="text-sm text-slate-400">${s.group||''} • GPA: ${s.gpa||'—'}</p></div></div>
+    <h4 class="font-bold text-slate-700 mb-3 text-sm">Hisobotlar (${myRep.length} ta)</h4>
+    ${myRep.map(r=>`<div class="p-3 bg-slate-50 rounded-xl mb-2 text-sm"><div class="flex justify-between mb-1"><span class="font-bold">${r.date}</span>${statusBadge(r.status)}</div><p class="text-slate-600">${r.content}</p></div>`).join('') || '<p class="text-sm text-slate-400">Hisobotlar yo\'q</p>'}
+    <button onclick="this.closest('div[style]').remove()" class="mt-4 w-full py-2 bg-slate-100 text-slate-600 rounded-xl font-bold text-sm hover:bg-slate-200 transition">Yopish</button>
+  </div>`;
+  document.body.appendChild(m);
+  m.onclick=e=>{ if(e.target===m) m.remove(); };
+};
+
+function renderTeacherReports(view){
+  view.innerHTML = `
+  <div class="flex gap-3 mb-5">
+    <button onclick="filterReports('all',this)" class="px-4 py-2 bg-violet-600 text-white rounded-xl text-xs font-black uppercase shadow rep-filter">Hammasi</button>
+    <button onclick="filterReports('pending',this)" class="px-4 py-2 bg-white text-slate-500 rounded-xl text-xs font-black uppercase border rep-filter">Kutilmoqda</button>
+    <button onclick="filterReports('approved',this)" class="px-4 py-2 bg-white text-slate-500 rounded-xl text-xs font-black uppercase border rep-filter">Tasdiqlangan</button>
+  </div>
+  <p class="text-xs text-violet-500 font-bold bg-violet-50 rounded-xl px-4 py-2 mb-4 inline-block"><i class="fas fa-info-circle mr-1"></i>Siz faqat monitoring va kuzatuv qilasiz. Tasdiqlash kafedra mudiri va admin vakolatida.</p>
+  <div id="reportCards" class="space-y-4"></div>`;
+  renderReportCards('all');
+}
+
+function renderReportCards(filter){
+  const el=document.getElementById('reportCards'); if(!el) return;
+  const filtered = filter==='all' ? reports : reports.filter(r=>r.status===filter);
+  el.innerHTML = filtered.map(r=>`
+    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
+      <div class="flex justify-between items-start mb-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-violet-100 text-violet-600 rounded-xl flex items-center justify-center font-bold">${r.studentName.charAt(0)}</div>
+          <div><p class="font-black text-slate-800">${r.studentName}</p><p class="text-xs text-slate-400">${r.date}</p></div>
+        </div>
+        ${statusBadge(r.status)}
+      </div>
+      <div class="bg-slate-50 rounded-xl p-4 mb-4"><p class="text-sm text-slate-700 italic">"${r.content}"</p></div>
+      <div class="flex gap-2 items-center">
+        ${statusBadge(r.status)}
+        ${r.status==='pending'?`<p class="text-amber-600 text-xs font-bold ml-2"><i class="fas fa-clock mr-1"></i>Kafedra mudiri tasdiqlashini kutmoqda</p>`:''}
+        ${r.status==='approved'?`<p class="text-emerald-600 text-xs font-bold ml-2"><i class="fas fa-check-circle mr-1"></i>Tasdiqlangan</p>`:''}
+        ${r.status==='rejected'?`<p class="text-red-500 text-xs font-bold ml-2"><i class="fas fa-times-circle mr-1"></i>Rad etilgan</p>`:''}
+      </div>
+    </div>`).join('') || emptyState('fa-file-alt','Hisobotlar yo\'q');
+}
+
+window.filterReports = (f,btn) => {
+  document.querySelectorAll('.rep-filter').forEach(b=>{ b.className='px-4 py-2 bg-white text-slate-500 rounded-xl text-xs font-black uppercase border rep-filter'; });
+  btn.className='px-4 py-2 bg-violet-600 text-white rounded-xl text-xs font-black uppercase shadow rep-filter';
+  renderReportCards(f);
+};
+
+function renderTeacherAssign(view){
+  const students = systemUsers.filter(u=>u.role==='student');
+  view.innerHTML = `
+  <div class="max-w-3xl mx-auto space-y-4">
+    ${students.map(s=>`
+    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm flex items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <div class="w-11 h-11 bg-violet-100 text-violet-600 rounded-xl flex items-center justify-center font-bold">${s.name.charAt(0)}</div>
+        <div>
+          <p class="font-black text-slate-800">${s.name}</p>
+          <p class="text-xs text-slate-400">${s.group||'Guruh belgilanmagan'}</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <select onchange="assignToCompany(${s.id}, this.value)" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold outline-none">
+          <option value="">Korxona tanlang...</option>
+          ${companies.map(c=>`<option value="${c.id}" ${c.quota<=c.filled?'disabled':''} >${c.name} ${c.quota<=c.filled?'(to\'lgan)':''}</option>`).join('')}
+        </select>
+        <button onclick="openStudentDetail(${s.id})" class="px-3 py-2 bg-violet-50 text-violet-600 rounded-xl text-xs font-bold hover:bg-violet-100 transition"><i class="fas fa-eye"></i></button>
+      </div>
+    </div>`).join('')}
+  </div>`;
+}
+
+window.assignToCompany = (studId, compId) => {
+  if(!compId) return;
+  const c=companies.find(x=>x.id==compId);
+  const s=systemUsers.find(x=>x.id===studId);
+  if(c && s){ showToast(`${s.name} → ${c.name}ga biriktirildi!`); }
+};
+
+function renderTeacherMonitor(view){
+  const students = systemUsers.filter(u=>u.role==='student');
+  view.innerHTML = `
+  <div class="grid grid-cols-3 gap-4 mb-6">
+    ${statCard('<i class="fas fa-users"></i>','bg-violet-600','Jami',students.length,'ta talaba')}
+    ${statCard('<i class="fas fa-check"></i>','bg-emerald-600','Keldi',2,'bugun')}
+    ${statCard('<i class="fas fa-times"></i>','bg-red-500','Kelmadi',1,'bugun')}
+  </div>
+  <div class="grid md:grid-cols-3 gap-4">
+    ${students.map((s,i)=>`
+    <div class="bg-white rounded-2xl p-5 border-l-4 ${i===2?'border-red-400 opacity-70':'border-emerald-400'} shadow-sm">
+      <div class="flex items-center gap-3 mb-3">
+        <div class="w-10 h-10 bg-violet-100 text-violet-600 rounded-xl flex items-center justify-center font-bold">${s.name.charAt(0)}</div>
+        <div><p class="font-black text-slate-800 text-sm">${s.name}</p><p class="text-xs ${i===2?'text-red-400':'text-emerald-500'} font-bold">${i===2?'✖ Kelmadi':'✓ Keldi'}</p></div>
+      </div>
+      ${i!==2?`<div class="bg-slate-50 rounded-xl p-3 text-xs text-slate-600">"Bugun ${['kredit hujjatlar','mijozlar xizmati'][i]||'ishlar'} bilan shug\'uldim."</div>`:'<p class="text-xs text-red-400 italic">Hisobot topshirilmagan</p>'}
+    </div>`).join('')}
+  </div>`;
+}
+
+function renderTeacherChat(view){
+  const students = systemUsers.filter(u=>u.role==='student');
+  view.innerHTML = `
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden flex" style="height:500px">
+    <div class="w-64 border-r border-slate-100 flex flex-col">
+      <div class="p-4 border-b border-slate-100 bg-slate-50">
+        <p class="font-black text-slate-800 text-sm">Talabalar</p>
+      </div>
+      <div id="chatList" class="flex-1 overflow-y-auto p-3 space-y-2">
+        ${students.map(s=>`
+          <div onclick="selectChat(${s.id})" data-uid="${s.id}" class="chat-student flex items-center gap-3 p-3 rounded-xl cursor-pointer hover:bg-blue-50 transition">
+            <div class="w-9 h-9 bg-violet-100 text-violet-600 rounded-xl flex items-center justify-center font-bold text-sm">${s.name.charAt(0)}</div>
+            <div><p class="font-bold text-sm text-slate-800">${s.name}</p><p class="text-xs text-emerald-500">Online</p></div>
+          </div>`).join('')}
+      </div>
+    </div>
+    <div class="flex-1 flex flex-col">
+      <div class="p-4 border-b border-slate-100 flex items-center gap-3">
+        <div id="chatAvatar" class="w-9 h-9 bg-violet-600 text-white rounded-xl flex items-center justify-center font-bold">?</div>
+        <div><p id="chatName" class="font-bold text-slate-800 text-sm">Talabani tanlang</p><p class="text-xs text-slate-400">Suhbat boshlash uchun</p></div>
+      </div>
+      <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-slate-50">
+        <p class="text-center text-slate-400 text-sm mt-10"><i class="fas fa-comments text-3xl mb-2 block opacity-20"></i>Talabani tanlab xabar yuboring</p>
+      </div>
+      <div id="chatInput" class="p-3 bg-white border-t border-slate-100 flex gap-2 hidden">
+        <input type="text" id="chatMsg" onkeypress="if(event.key==='Enter')sendChat()" placeholder="Xabar..." class="flex-1 bg-slate-100 rounded-xl px-4 py-2.5 text-sm outline-none">
+        <button onclick="sendChat()" class="w-10 h-10 bg-violet-600 text-white rounded-xl flex items-center justify-center hover:bg-violet-700 transition"><i class="fas fa-paper-plane text-sm"></i></button>
+      </div>
+    </div>
+  </div>`;
+}
+
+window.selectChat = (uid) => {
+  document.querySelectorAll('.chat-student').forEach(el=>el.classList.remove('bg-blue-100'));
+  document.querySelector(`.chat-student[data-uid="${uid}"]`).classList.add('bg-blue-100');
+  selectedChatUser = systemUsers.find(u=>u.id===uid);
+  if(!selectedChatUser) return;
+  document.getElementById('chatAvatar').textContent = selectedChatUser.name.charAt(0);
+  document.getElementById('chatName').textContent = selectedChatUser.name;
+  document.getElementById('chatInput').classList.remove('hidden');
+  const msgs = messages.filter(m=>(m.from===4&&m.to===uid)||(m.from===uid&&m.to===4));
+  const box = document.getElementById('chatMessages');
+  box.innerHTML = msgs.length ? msgs.map(m=>`
+    <div class="flex ${m.from===4?'justify-end':'justify-start'}">
+      <div class="${m.from===4?'bg-violet-600 text-white rounded-t-2xl rounded-bl-2xl':'bg-white border text-slate-700 rounded-t-2xl rounded-br-2xl'} p-3 max-w-xs shadow-sm">
+        <p class="text-sm">${m.text}</p><p class="text-[10px] ${m.from===4?'text-violet-200':'text-slate-400'} mt-1 text-right">${m.time}</p>
+      </div>
+    </div>`).join('') : '<p class="text-center text-slate-400 text-sm mt-4">Xabarlar yo\'q</p>';
+  box.scrollTop=box.scrollHeight;
+};
+window.sendChat = () => {
+  if(!selectedChatUser) return;
+  const input=document.getElementById('chatMsg'); const text=input.value.trim(); if(!text) return;
+  const now=new Date(); const time=`${now.getHours()}:${String(now.getMinutes()).padStart(2,'0')}`;
+  messages.push({id:Date.now(),from:4,to:selectedChatUser.id,text,time,read:false});
+  input.value=''; selectChat(selectedChatUser.id);
+  setTimeout(()=>{ messages.push({id:Date.now(),from:selectedChatUser.id,to:4,text:'Tushunarli, ko\'rib chiqaman!',time,read:false}); selectChat(selectedChatUser.id); },1500);
+};
+
+function renderTeacherDocs(view){
+  const docs=[{name:"Metodik qo'llanma 2026",type:'PDF',from:'Kafedra Mudiri',date:'12.02.2026'},{name:"Amaliyot Buyrug'i",type:'DOCX',from:'Kafedra Mudiri',date:'10.02.2026'}];
+  view.innerHTML=`
+  <div class="max-w-2xl mx-auto space-y-4">
+    ${docs.map(d=>`
+    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm flex items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center text-2xl ${d.type==='PDF'?'text-red-500':'text-blue-500'}">
+          <i class="fas ${d.type==='PDF'?'fa-file-pdf':'fa-file-word'}"></i>
+        </div>
+        <div><p class="font-black text-slate-800 text-sm">${d.name}</p><p class="text-xs text-slate-400"><i class="fas fa-user mr-1"></i>${d.from} • ${d.date}</p></div>
+      </div>
+      <button onclick="showToast('Fayl yuklanmoqda...')" class="w-10 h-10 bg-slate-50 text-slate-400 hover:bg-violet-600 hover:text-white rounded-xl flex items-center justify-center transition"><i class="fas fa-download text-sm"></i></button>
+    </div>`).join('')}
+    ${emptyState('fa-inbox','Yangi hujjatlar kelmadi')}
+  </div>`;
+}
+
+// =============================================
+// MENTOR PAGES
+// =============================================
+function renderMentorDashboard(view){
+  const interns = systemUsers.filter(u=>u.role==='student');
+  view.innerHTML=`
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+    ${statCard('<i class="fas fa-user-graduate"></i>','bg-emerald-600','Amaliyotchilar',interns.length,'ta')}
+    ${statCard('<i class="fas fa-check-circle"></i>','bg-blue-600','Keldi',2,'bugun')}
+    ${statCard('<i class="fas fa-star"></i>','bg-amber-500','O\'rtacha KPI','87%','bu hafta')}
+    ${statCard('<i class="fas fa-file-alt"></i>','bg-violet-600','Hisobotlar',reports.length,'ta jami')}
+  </div>
+  <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+    ${sectionHeader('Bugungi Davomat',`<button onclick="navTo('m_attendance')" class="text-xs text-blue-600 font-bold hover:underline">Barchasi →</button>`)}
+    <div class="space-y-3">
+      ${interns.map((s,i)=>`
+      <div class="flex items-center justify-between p-3 ${i<2?'bg-emerald-50':'bg-red-50'} rounded-xl">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 ${i<2?'bg-emerald-100 text-emerald-600':'bg-red-100 text-red-500'} rounded-xl flex items-center justify-center font-bold text-sm">${s.name.charAt(0)}</div>
+          <span class="font-bold text-sm">${s.name}</span>
+        </div>
+        <span class="${i<2?'text-emerald-600':'text-red-500'} text-sm font-bold">${i<2?'✓ Keldi':'✖ Kelmadi'}</span>
+      </div>`).join('')}
+    </div>
+  </div>`;
+}
+
+function renderMentorInterns(view){
+  const interns = systemUsers.filter(u=>u.role==='student');
+  view.innerHTML=`
+  <div class="mb-4"><input type="text" id="internSearch" oninput="filterInternTable()" placeholder="Ism yoki yo'nalish bo'yicha..." class="w-full max-w-sm bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-emerald-400"></div>
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+    <table class="w-full text-sm">
+      <thead class="bg-slate-50 text-xs text-slate-400 uppercase border-b border-slate-100">
+        <tr><th class="p-4 text-left">Amaliyotchi</th><th class="p-4 text-left">Yo'nalish</th><th class="p-4 text-left">KPI</th><th class="p-4 text-left">Holat</th><th class="p-4 text-left">Amal</th></tr>
+      </thead>
+      <tbody id="internTableBody">
+        ${interns.map((s,i)=>`
+        <tr class="border-b border-slate-50 hover:bg-slate-50 transition">
+          <td class="p-4"><div class="flex items-center gap-3"><div class="w-9 h-9 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center font-bold">${s.name.charAt(0)}</div><span class="font-bold">${s.name}</span></div></td>
+          <td class="p-4 text-slate-500">${['Frontend','UI/UX','Backend'][i]||'IT'}</td>
+          <td class="p-4">
+            <div class="flex items-center gap-2"><div class="w-16 bg-slate-100 rounded-full h-1.5"><div class="bg-emerald-500 h-1.5 rounded-full" style="width:${[95,88,78][i]||80}%"></div></div><span class="text-xs font-bold">${[95,88,78][i]||80}%</span></div>
+          </td>
+          <td class="p-4">${statusBadge(i<2?'Keldi':'Kutilmoqda')}</td>
+          <td class="p-4">
+            <button onclick="mentorApprove(${s.id})" class="px-3 py-1.5 bg-emerald-50 text-emerald-600 hover:bg-emerald-100 rounded-lg text-xs font-bold transition"><i class="fas fa-check mr-1"></i>Tasdiqlash</button>
+          </td>
+        </tr>`).join('')}
+      </tbody>
+    </table>
+  </div>`;
+}
+
+window.filterInternTable = () => {
+  const q=(document.getElementById('internSearch').value||'').toLowerCase();
+  document.querySelectorAll('#internTableBody tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(q)?'':'none');
+};
+window.mentorApprove = (id) => {
+  const s=systemUsers.find(u=>u.id===id); if(s) showToast(`${s.name} — davomat tasdiqlandi!`);
+};
+
+function renderMentorDaily(view){
+  view.innerHTML=`
+  <div class="space-y-4">
+    ${reports.map(r=>`
+    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
+      <div class="flex justify-between items-start mb-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center font-bold">${r.studentName.charAt(0)}</div>
+          <div><p class="font-black text-slate-800">${r.studentName}</p><p class="text-xs text-slate-400">${r.date}</p></div>
+        </div>
+        ${statusBadge(r.status)}
+      </div>
+      <div class="bg-slate-50 rounded-xl p-4 mb-3 border-l-4 border-emerald-400">
+        <p class="text-sm text-slate-700 italic">"${r.content}"</p>
+      </div>
+      ${r.status==='pending'?`
+      <div class="flex gap-2">
+        <button onclick="approveReport(${r.id});renderPage('m_daily')" class="flex-1 py-2 bg-emerald-500 text-white text-xs font-bold rounded-xl hover:bg-emerald-600 transition"><i class="fas fa-check mr-1"></i>Tasdiqlash</button>
+        <button onclick="rejectReport(${r.id});renderPage('m_daily')" class="py-2 px-4 bg-red-50 text-red-500 text-xs font-bold rounded-xl hover:bg-red-100 transition">Rad</button>
+      </div>`:''}
+    </div>`).join('')||emptyState('fa-book-open','Kundaliklar yo\'q')}
+  </div>`;
+}
+
+function renderMentorKpi(view){
+  const students = systemUsers.filter(u=>u.role==='student');
+  view.innerHTML=`
+  <div class="max-w-3xl mx-auto space-y-4">
+    ${students.map((s,i)=>{
+      const kpi=[95,88,78][i]||80;
+      const color = kpi>=90?'bg-emerald-500':kpi>=75?'bg-blue-500':'bg-amber-500';
+      return `<div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center gap-3"><div class="w-11 h-11 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center font-bold">${s.name.charAt(0)}</div><div><p class="font-black text-slate-800">${s.name}</p><p class="text-xs text-slate-400">${s.group||'611-21'} • KPI: ${kpi}%</p></div></div>
+          <span class="text-2xl font-black ${kpi>=90?'text-emerald-600':kpi>=75?'text-blue-600':'text-amber-600'}">${kpi}%</span>
+        </div>
+        <div class="w-full bg-slate-100 rounded-full h-3 mb-3"><div class="${color} h-3 rounded-full transition-all duration-500" style="width:${kpi}%"></div></div>
+        <div class="grid grid-cols-3 gap-3">
+          <div class="bg-slate-50 rounded-xl p-3 text-center"><p class="text-xs text-slate-400 font-bold">Davomat</p><input type="number" min="0" max="40" value="${Math.round(kpi*0.4)}" onchange="updateKpi(${s.id})" class="text-sm font-black text-center w-full outline-none bg-transparent mt-1"></div>
+          <div class="bg-slate-50 rounded-xl p-3 text-center"><p class="text-xs text-slate-400 font-bold">Hisobotlar</p><input type="number" min="0" max="30" value="${Math.round(kpi*0.3)}" onchange="updateKpi(${s.id})" class="text-sm font-black text-center w-full outline-none bg-transparent mt-1"></div>
+          <div class="bg-slate-50 rounded-xl p-3 text-center"><p class="text-xs text-slate-400 font-bold">Sifat</p><input type="number" min="0" max="30" value="${Math.round(kpi*0.3)}" onchange="updateKpi(${s.id})" class="text-sm font-black text-center w-full outline-none bg-transparent mt-1"></div>
+        </div>
+      </div>`;
+    }).join('')}
+  </div>`;
+}
+
+window.updateKpi = (id) => { showToast('KPI yangilandi!'); };
+
+function renderMentorAttendance(view){
+  const students = systemUsers.filter(u=>u.role==='student');
+  const today = new Date().toLocaleDateString('uz-UZ');
+  view.innerHTML=`
+  <div class="bg-blue-50 border border-blue-200 rounded-2xl p-4 mb-5 flex items-center gap-3">
+    <i class="fas fa-info-circle text-blue-500"></i>
+    <p class="text-sm text-blue-700 font-semibold">Bugun: ${today} — GPS orqali tasdiqlash</p>
+  </div>
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+    <div class="p-4 border-b border-slate-100 flex justify-between items-center">
+      <h3 class="font-black text-slate-900">Bugungi Davomat</h3>
+      <button onclick="markAllPresent()" class="px-4 py-2 bg-emerald-500 text-white text-xs font-bold rounded-xl hover:bg-emerald-600 transition"><i class="fas fa-check-double mr-1"></i>Barchani belgilash</button>
+    </div>
+    <div id="attendanceBody" class="divide-y divide-slate-50">
+      ${students.map((s,i)=>`
+      <div class="flex items-center justify-between p-4" id="att-${s.id}">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center font-bold">${s.name.charAt(0)}</div>
+          <div><p class="font-bold text-slate-800">${s.name}</p><p class="text-xs text-slate-400">${s.group||'611-21'}</p></div>
+        </div>
+        <div class="flex items-center gap-3">
+          <div id="att-status-${s.id}" class="text-xs font-bold ${i<2?'text-emerald-600':'text-slate-300'}">${i<2?'✓ Keldi':'— Belgilanmagan'}</div>
+          <button onclick="markPresent(${s.id})" class="px-3 py-1.5 bg-emerald-50 text-emerald-600 hover:bg-emerald-500 hover:text-white rounded-lg text-xs font-bold transition"><i class="fas fa-fingerprint mr-1"></i>Tasdiqlash</button>
+        </div>
+      </div>`).join('')}
+    </div>
+  </div>`;
+}
+
+window.markPresent = (id) => {
+  const el=document.getElementById(`att-status-${id}`); if(el){ el.textContent='✓ Keldi'; el.className='text-xs font-bold text-emerald-600'; showToast('Davomat tasdiqlandi!'); }
+};
+window.markAllPresent = () => {
+  systemUsers.filter(u=>u.role==='student').forEach(s=>markPresent(s.id));
+  showToast('Barcha amaliyotchilar belgilandi!');
+};
+
+function renderMentorCert(view){
+  const students=systemUsers.filter(u=>u.role==='student');
+  view.innerHTML=`
+  <div class="max-w-2xl mx-auto space-y-4">
+    ${students.map((s,i)=>`
+    <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm flex items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 bg-gradient-to-br from-amber-400 to-orange-500 text-white rounded-xl flex items-center justify-center font-bold shadow-md">${s.name.charAt(0)}</div>
+        <div>
+          <p class="font-black text-slate-800">${s.name}</p>
+          <p class="text-xs text-slate-400">KPI: ${[95,88,78][i]||80}% • Amaliyot: 30 kun</p>
+          <p class="text-xs ${[95,88,78][i]>=80?'text-emerald-500':'text-amber-500'} font-bold mt-0.5">${[95,88,78][i]>=80?'✓ Sertifikatga loyiq':'⚠ KPI yetarli emas'}</p>
+        </div>
+      </div>
+      <button onclick="generateCert('${s.name}',${[95,88,78][i]||80})" class="px-4 py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs rounded-xl transition active:scale-95 shadow-md shadow-amber-200"><i class="fas fa-file-pdf mr-1"></i>PDF Sertifikat</button>
+    </div>`).join('')}
+  </div>`;
+}
+
+window.generateCert = (name, kpi) => {
+  try {
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF('l','mm','a4');
+    doc.setFillColor(37,99,235); doc.rect(0,0,297,210,'F');
+    doc.setFillColor(255,255,255); doc.rect(10,10,277,190,'F');
+    doc.setDrawColor(37,99,235); doc.setLineWidth(3); doc.rect(10,10,277,190);
+    doc.setFont('helvetica','bold'); doc.setFontSize(28); doc.setTextColor(37,99,235);
+    doc.text('AMALIYOT SERTIFIKATI',148.5,55,{align:'center'});
+    doc.setFontSize(13); doc.setTextColor(100,116,139);
+    doc.text('Ushbu sertifikat quyidagi shaxsga beriladi:',148.5,75,{align:'center'});
+    doc.setFontSize(26); doc.setTextColor(15,23,42);
+    doc.text(name.toUpperCase(),148.5,100,{align:'center'});
+    doc.setFontSize(13); doc.setTextColor(100,116,139);
+    doc.text("Smart Internship Platform orqali muvaffaqiyatli amaliyot o'tadi",148.5,118,{align:'center'});
+    doc.text(`KPI ko'rsatkichi: ${kpi}%  |  Davomiyligi: 30 kun`,148.5,130,{align:'center'});
+    doc.setFontSize(11);
+    doc.text('Sana: '+new Date().toLocaleDateString('uz-UZ'),50,175);
+    doc.text('Smart-Intern Platform 2026',200,175);
+    doc.save(`${name}_Sertifikat.pdf`);
+    showToast(`${name} uchun sertifikat yaratildi!`);
+  } catch(e){ showToast('PDF yaratishda xatolik: jsPDF yuklanmagan','error'); }
+};
+
+// =============================================
+// MUDIR PAGES
+// =============================================
+function renderMudirDashboard(view){
+  const students=systemUsers.filter(u=>u.role==='student');
+  view.innerHTML=`
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+    ${statCard('<i class="fas fa-users"></i>','bg-amber-500','Jami Talabalar',students.length,'ta')}
+    ${statCard('<i class="fas fa-building"></i>','bg-blue-600','Korxonalar',companies.length,'ta hamkor')}
+    ${statCard('<i class="fas fa-file-alt"></i>','bg-emerald-600','Hisobotlar',reports.length,'ta')}
+    ${statCard('<i class="fas fa-chart-line"></i>','bg-violet-600','O\'rtacha KPI','87%','bu oy')}
+  </div>
+  <div class="grid lg:grid-cols-2 gap-6">
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-4">KPI Dinamikasi</h3>
+      <canvas id="kpiChart" height="150"></canvas>
+    </div>
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-4">Korxonalar bo'sh joylar</h3>
+      ${companies.map(c=>`
+        <div class="mb-3">
+          <div class="flex justify-between text-xs font-bold mb-1"><span>${c.name}</span><span>${c.filled}/${c.quota}</span></div>
+          <div class="w-full bg-slate-100 rounded-full h-2"><div class="bg-blue-500 h-2 rounded-full" style="width:${Math.round(c.filled/c.quota*100)}%"></div></div>
+        </div>`).join('')}
+    </div>
+  </div>`;
+  setTimeout(()=>{
+    const ctx=document.getElementById('kpiChart'); if(!ctx) return;
+    new Chart(ctx,{ type:'line', data:{ labels:['Dush','Sesh','Chor','Pay','Jum','Shan'], datasets:[{label:'KPI %',data:[78,82,88,85,91,87],borderColor:'#f59e0b',backgroundColor:'rgba(245,158,11,0.1)',fill:true,tension:0.4,pointBackgroundColor:'#f59e0b'}] }, options:{responsive:true,plugins:{legend:{display:false}}} });
+  },100);
+}
+
+function renderMudirStats(view){
+  view.innerHTML=`
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+    ${statCard('<i class="fas fa-users"></i>','bg-blue-600','Jami Talabalar','124','ta')}
+    ${statCard('<i class="fas fa-check-circle"></i>','bg-emerald-600','Amaliyotda','107','ta — 86%')}
+    ${statCard('<i class="fas fa-file-check"></i>','bg-violet-600','Hujjat topshirdi','42','ta')}
+    ${statCard('<i class="fas fa-exclamation-triangle"></i>','bg-red-500','Kechikkanlar','12','ta')}
+  </div>
+  <div class="grid lg:grid-cols-2 gap-6">
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-4">Yo'nalishlar bo'yicha</h3>
+      <canvas id="dirChart" height="200"></canvas>
+    </div>
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-4">Haftalik Davomat</h3>
+      <canvas id="attChart" height="200"></canvas>
+    </div>
+  </div>`;
+  setTimeout(()=>{
+    const c1=document.getElementById('dirChart'); if(c1) new Chart(c1,{type:'doughnut',data:{labels:['IT','Moliya','Marketing','Boshqa'],datasets:[{data:[45,30,20,29],backgroundColor:['#3b82f6','#10b981','#f59e0b','#8b5cf6'],borderWidth:0}]},options:{plugins:{legend:{position:'bottom'}}}});
+    const c2=document.getElementById('attChart'); if(c2) new Chart(c2,{type:'bar',data:{labels:['Dush','Sesh','Chor','Pay','Jum'],datasets:[{label:'Keldi',data:[98,95,100,92,88],backgroundColor:'#10b981'},{label:'Kelmadi',data:[2,5,0,8,12],backgroundColor:'#f87171'}]},options:{responsive:true,scales:{x:{stacked:true},y:{stacked:true,max:110}},plugins:{legend:{position:'bottom'}}}});
+  },100);
+}
+
+function renderMudirGroups(view){
+  view.innerHTML=`
+  <div class="flex justify-between items-center mb-5">
+    <p class="text-sm text-slate-500">${companies.length} ta hamkor korxona ro'yxatda</p>
+    <button onclick="addCompanyModal()" class="px-4 py-2 bg-amber-500 text-white font-bold text-sm rounded-xl hover:bg-amber-600 transition"><i class="fas fa-plus mr-2"></i>Yangi qo'shish</button>
+  </div>
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+    ${companies.map(c=>{
+      const free=c.quota-c.filled; const pct=Math.round(c.filled/c.quota*100);
+      return `<div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm hover:shadow-md transition">
+        <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center text-xl"><i class="fas fa-building"></i></div>
+          <span class="text-xs font-bold px-2 py-1 rounded-full ${free>0?'bg-emerald-100 text-emerald-600':'bg-red-100 text-red-600'}">${free>0?`Bo'sh: ${free}`:"To'lgan"}</span>
+        </div>
+        <h4 class="font-black text-slate-800 mb-1">${c.name}</h4>
+        <p class="text-xs text-slate-400 mb-3"><i class="fas fa-map-marker-alt mr-1"></i>${c.address}</p>
+        <div class="flex justify-between text-xs font-bold text-slate-500 mb-1"><span>To'ldirilganlik</span><span>${c.filled}/${c.quota}</span></div>
+        <div class="w-full bg-slate-100 rounded-full h-2"><div class="bg-amber-500 h-2 rounded-full" style="width:${pct}%"></div></div>
+      </div>`;}).join('')}
+  </div>`;
+}
+
+window.addCompanyModal = () => {
+  const m=document.createElement('div');
+  m.style.cssText='position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px;';
+  m.innerHTML=`<div class="bg-white rounded-2xl p-6 max-w-sm w-full shadow-2xl"><h3 class="font-black text-slate-900 mb-5">Yangi Korxona</h3><div class="space-y-3"><input id="ncName" placeholder="Korxona nomi" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-amber-400"><input id="ncAddr" placeholder="Manzil" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-amber-400"><input id="ncQuota" type="number" placeholder="Kvota (talabalar soni)" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-amber-400"></div><div class="flex gap-3 mt-5"><button onclick="saveCompany()" class="flex-1 py-3 bg-amber-500 text-white font-bold rounded-xl hover:bg-amber-600 transition text-sm">Saqlash</button><button onclick="this.closest('div[style]').remove()" class="flex-1 py-3 bg-slate-100 text-slate-600 font-bold rounded-xl text-sm">Bekor</button></div></div>`;
+  document.body.appendChild(m);
+  m.onclick=e=>{ if(e.target===m) m.remove(); };
+  window.saveCompany=()=>{ const n=document.getElementById('ncName').value.trim(); if(!n){showToast('Nomni kiriting','error');return;} companies.push({id:Date.now(),name:n,address:document.getElementById('ncAddr').value||'Toshkent',quota:parseInt(document.getElementById('ncQuota').value)||5,filled:0}); m.remove(); showToast(`"${n}" qo'shildi!`); renderPage('d_groups'); };
+};
+
+function renderMudirReports(view){
+  view.innerHTML=`
+  <div class="grid grid-cols-3 gap-4 mb-6">
+    ${statCard('<i class="fas fa-users"></i>','bg-blue-600','Jami',systemUsers.filter(u=>u.role==='student').length,'ta talaba')}
+    ${statCard('<i class="fas fa-clock"></i>','bg-amber-500','Kutilmoqda',reports.filter(r=>r.status==='pending').length,'ta tasdiqlash')}
+    ${statCard('<i class="fas fa-check-circle"></i>','bg-emerald-600','Tasdiqlangan',reports.filter(r=>r.status==='approved').length,'ta')}
+  </div>
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden mb-6">
+    <div class="p-5 border-b border-slate-100 flex justify-between items-center">
+      <h3 class="font-black text-slate-900">Hisobotlarni Tasdiqlash (Kafedra Mudiri)</h3>
+      <button onclick="exportReport()" class="px-4 py-2 bg-amber-500 text-white font-bold text-xs rounded-xl hover:bg-amber-600 transition"><i class="fas fa-file-export mr-1"></i>Eksport</button>
+    </div>
+    <div class="p-5 space-y-4" id="mudirReportList">
+      ${reports.map(r=>`
+      <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+        <div class="flex justify-between items-start mb-2">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center font-bold">${r.studentName.charAt(0)}</div>
+            <div><p class="font-black text-slate-800 text-sm">${r.studentName}</p><p class="text-xs text-slate-400">${r.date}</p></div>
+          </div>
+          ${statusBadge(r.status)}
+        </div>
+        <p class="text-xs text-slate-600 mb-3 pl-12">${r.content.substring(0,100)}...</p>
+        ${r.status==='pending'?`
+        <div class="flex gap-2 pl-12">
+          <button onclick="mudirApproveReport(${r.id})" class="flex-1 py-2 bg-emerald-500 text-white text-xs font-bold rounded-xl hover:bg-emerald-600 transition"><i class="fas fa-check mr-1"></i>Tasdiqlash</button>
+          <button onclick="mudirRejectReport(${r.id})" class="py-2 px-4 bg-red-50 text-red-500 text-xs font-bold rounded-xl hover:bg-red-100 transition">Rad etish</button>
+        </div>`:`<p class="text-xs font-bold pl-12 ${r.status==='approved'?'text-emerald-500':'text-red-400'}"><i class="fas fa-check-circle mr-1"></i>${r.status==='approved'?'Siz tomondan tasdiqlangan':'Rad etilgan'}</p>`}
+      </div>`).join('')}
+    </div>
+  </div>`;
+}
+
+window.mudirApproveReport = (id) => {
+  const r=reports.find(x=>x.id===id); if(r){ r.status='approved'; showToast('Hisobot kafedra mudiri tomonidan tasdiqlandi!'); renderPage('d_reports'); }
+};
+window.mudirRejectReport = (id) => {
+  const r=reports.find(x=>x.id===id); if(r){ r.status='rejected'; showToast('Hisobot rad etildi','warning'); renderPage('d_reports'); }
+};
+
+window.exportReport = () => { showToast('Hisobot yuklanmoqda... (Demo rejim)','info'); };
+
+function renderMudirSend(view){
+  view.innerHTML=`
+  <div class="max-w-2xl mx-auto bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+    <h3 class="font-black text-slate-900 mb-6">Hujjat Tarqatish</h3>
+    <div class="space-y-4">
+      <div>
+        <label class="text-xs font-bold text-slate-400 uppercase">Kimga yuboriladi?</label>
+        <select id="sendTo" class="mt-1 w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm outline-none">
+          <option value="teacher">O'qituvchilarga (Metodik)</option>
+          <option value="student">Barcha Talabalarga</option>
+          <option value="mentor">Korxona Mentorlariga</option>
+        </select>
+      </div>
+      <div>
+        <label class="text-xs font-bold text-slate-400 uppercase">Hujjat turi</label>
+        <select id="docTypeM" class="mt-1 w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm outline-none">
+          <option>Amaliyot Yo'llanmasi</option><option>Metodik qo'llanma</option><option>Kafedra buyrug'i</option><option>Jadval</option>
+        </select>
+      </div>
+      <div>
+        <label class="text-xs font-bold text-slate-400 uppercase">Izoh</label>
+        <textarea id="sendNote" rows="3" placeholder="Qo'shimcha izoh..." class="mt-1 w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm outline-none resize-none focus:ring-2 focus:ring-amber-400"></textarea>
+      </div>
+      <div class="border-2 border-dashed border-slate-200 hover:border-amber-400 rounded-xl p-6 text-center cursor-pointer transition" onclick="document.getElementById('mudirFile').click()">
+        <i class="fas fa-cloud-upload-alt text-3xl text-slate-300 mb-2"></i>
+        <p class="text-sm text-slate-500" id="mudirFileName">Faylni tanlang yoki bu yerga tashlang</p>
+        <input type="file" id="mudirFile" class="hidden" onchange="document.getElementById('mudirFileName').textContent=this.files[0]?.name||'Tanlanmagan'">
+      </div>
+      <button onclick="sendMudirDoc()" class="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold py-3.5 rounded-xl transition active:scale-95"><i class="fas fa-paper-plane mr-2"></i>Tarqatish</button>
+    </div>
+  </div>`;
+}
+
+window.sendMudirDoc = () => {
+  const to=document.getElementById('sendTo').value; const type=document.getElementById('docTypeM').value;
+  const labels={'teacher':"O'qituvchilarga",'student':'Talabalarga','mentor':'Mentorlariga'};
+  showToast(`"${type}" ${labels[to]} muvaffaqiyatli yuborildi!`);
+};
+
+function renderMudirRating(view){
+  const students=systemUsers.filter(u=>u.role==='student');
+  const rated=[{...students[0],kpi:95,rank:1},{...students[1],kpi:88,rank:2},{...students[2],kpi:78,rank:3}];
+  view.innerHTML=`
+  <div class="max-w-2xl mx-auto space-y-3">
+    <div class="bg-gradient-to-r from-amber-500 to-orange-500 rounded-2xl p-5 text-white text-center mb-6 shadow-lg">
+      <p class="text-sm opacity-80 uppercase font-bold mb-1">🏆 Oy reytingi</p>
+      <h2 class="text-2xl font-black">${rated[0].name}</h2>
+      <p class="text-amber-100 text-sm">KPI ${rated[0].kpi}% — birinchi o'rin!</p>
+    </div>
+    ${rated.map(s=>`
+    <div class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm flex items-center gap-4">
+      <div class="w-10 h-10 ${s.rank===1?'bg-amber-500':s.rank===2?'bg-slate-300':'bg-orange-400'} text-white rounded-xl flex items-center justify-center font-black text-sm">${s.rank}</div>
+      <div class="flex-1">
+        <p class="font-black text-slate-800">${s.name}</p>
+        <div class="flex items-center gap-2 mt-1"><div class="flex-1 bg-slate-100 rounded-full h-1.5"><div class="${s.rank===1?'bg-amber-500':s.rank===2?'bg-slate-400':'bg-orange-400'} h-1.5 rounded-full" style="width:${s.kpi}%"></div></div><span class="text-xs font-black">${s.kpi}%</span></div>
+      </div>
+      <button onclick="generateCert('${s.name}',${s.kpi})" class="px-3 py-2 bg-amber-50 text-amber-600 hover:bg-amber-500 hover:text-white rounded-xl text-xs font-bold transition"><i class="fas fa-certificate mr-1"></i>Sertifikat</button>
+    </div>`).join('')}
+  </div>`;
+}
+
+// =============================================
+// ADMIN PAGES
+// =============================================
+function renderAdminDashboard(view){
+  view.innerHTML=`
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+    ${statCard('<i class="fas fa-users"></i>','bg-rose-600','Jami foydalanuvchi',systemUsers.length,'ta')}
+    ${statCard('<i class="fas fa-building"></i>','bg-blue-600','Korxonalar',companies.length,'ta')}
+    ${statCard('<i class="fas fa-clock"></i>','bg-amber-500','Kutilmoqda',reports.filter(r=>r.status==='pending').length,'ta tasdiqlash')}
+    ${statCard('<i class="fas fa-server"></i>','bg-slate-600','Tizim holati','100%','Faol')}
+  </div>
+  <div class="grid lg:grid-cols-2 gap-6 mb-6">
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-4">Rollar bo'yicha</h3>
+      <canvas id="roleChart" height="180"></canvas>
+    </div>
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-4">Hisobotlarni Tasdiqlash / Baholash</h3>
+      <div class="space-y-3">
+        ${reports.filter(r=>r.status==='pending').length===0
+          ? `<div class="text-center py-6 text-slate-400"><i class="fas fa-check-double text-3xl mb-2 opacity-20 block"></i><p class="text-sm">Barcha hisobotlar ko'rib chiqilgan</p></div>`
+          : reports.filter(r=>r.status==='pending').map(r=>`
+          <div class="p-3 bg-amber-50 rounded-xl border border-amber-200">
+            <div class="flex justify-between mb-1"><p class="font-bold text-sm">${r.studentName}</p><span class="text-xs text-slate-400">${r.date}</span></div>
+            <p class="text-xs text-slate-600 mb-2">${r.content.substring(0,60)}...</p>
+            <div class="flex gap-2">
+              <button onclick="adminApproveReport(${r.id})" class="flex-1 py-1.5 bg-emerald-500 text-white text-xs font-bold rounded-lg hover:bg-emerald-600 transition"><i class="fas fa-check mr-1"></i>Tasdiqlash</button>
+              <button onclick="adminRejectReport(${r.id})" class="py-1.5 px-3 bg-red-50 text-red-500 text-xs font-bold rounded-lg hover:bg-red-100 transition">Rad</button>
+            </div>
+          </div>`).join('')}
+      </div>
+    </div>
+  </div>`;
+  setTimeout(()=>{
+    const ctx=document.getElementById('roleChart'); if(!ctx) return;
+    const counts={student:0,teacher:0,mentor:0,mudir:0,admin:0};
+    systemUsers.forEach(u=>counts[u.role]=(counts[u.role]||0)+1);
+    new Chart(ctx,{type:'pie',data:{labels:["Talaba","O'qituvchi","Mentor","Mudir","Admin"],datasets:[{data:Object.values(counts),backgroundColor:['#3b82f6','#7c3aed','#059669','#d97706','#e11d48'],borderWidth:0}]},options:{plugins:{legend:{position:'bottom'}}}});
+  },100);
+}
+
+window.adminApproveReport = (id) => {
+  const r=reports.find(x=>x.id===id); if(r){ r.status='approved'; showToast('Hisobot admin tomonidan tasdiqlandi!'); renderPage('a_dashboard'); }
+};
+window.adminRejectReport = (id) => {
+  const r=reports.find(x=>x.id===id); if(r){ r.status='rejected'; showToast('Hisobot rad etildi','warning'); renderPage('a_dashboard'); }
+};
+
+function renderAdminUsers(view){
+  view.innerHTML=`
+  <div class="flex justify-between items-center mb-5">
+    <input type="text" id="uSearch" oninput="filterUsers()" placeholder="Ism, login yoki rol bo'yicha..." class="bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-rose-400 w-72">
+    <button onclick="addUserModal()" class="px-4 py-2.5 bg-rose-600 text-white font-bold text-sm rounded-xl hover:bg-rose-700 transition"><i class="fas fa-user-plus mr-2"></i>Yangi foydalanuvchi</button>
+  </div>
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+    <table class="w-full text-sm">
+      <thead class="bg-slate-50 text-xs text-slate-400 uppercase border-b border-slate-100">
+        <tr><th class="p-4 text-left">Foydalanuvchi</th><th class="p-4 text-left">Rol</th><th class="p-4 text-left">Login</th><th class="p-4 text-left">Amal</th></tr>
+      </thead>
+      <tbody id="userTableBody"></tbody>
+    </table>
+  </div>`;
+  renderUserTable(systemUsers);
+}
+
+function renderUserTable(users){
+  const tbody=document.getElementById('userTableBody'); if(!tbody) return;
+  const roleColors={student:'bg-blue-100 text-blue-700',teacher:'bg-violet-100 text-violet-700',mentor:'bg-emerald-100 text-emerald-700',mudir:'bg-amber-100 text-amber-700',admin:'bg-rose-100 text-rose-700'};
+  tbody.innerHTML=users.map(u=>`
+    <tr class="border-b border-slate-50 hover:bg-slate-50 transition">
+      <td class="p-4"><div class="flex items-center gap-3"><div class="w-9 h-9 bg-slate-100 rounded-xl flex items-center justify-center font-bold text-slate-600">${u.name.charAt(0)}</div><span class="font-bold">${u.name}</span></div></td>
+      <td class="p-4"><span class="px-2 py-1 rounded-full text-xs font-bold ${roleColors[u.role]||'bg-slate-100 text-slate-600'}">${roleLabel(u.role)}</span></td>
+      <td class="p-4 font-mono text-blue-600">${u.login}</td>
+      <td class="p-4">
+        <div class="flex gap-2">
+          <button onclick="editUserModal(${u.id})" class="px-2 py-1.5 bg-blue-50 text-blue-600 hover:bg-blue-100 rounded-lg text-xs font-bold transition"><i class="fas fa-edit"></i></button>
+          <button onclick="deleteUser(${u.id})" class="px-2 py-1.5 bg-red-50 text-red-500 hover:bg-red-100 rounded-lg text-xs font-bold transition"><i class="fas fa-trash"></i></button>
+        </div>
+      </td>
+    </tr>`).join('');
+}
+
+window.filterUsers = () => {
+  const q=(document.getElementById('uSearch').value||'').toLowerCase();
+  renderUserTable(systemUsers.filter(u=>u.name.toLowerCase().includes(q)||u.login.toLowerCase().includes(q)||(u.role||'').toLowerCase().includes(q)));
+};
+
+window.deleteUser = (id) => {
+  const u=systemUsers.find(x=>x.id===id);
+  if(u) confirmModal(`"${u.name}"ni o'chirishni tasdiqlaysizmi?`, ()=>{ systemUsers=systemUsers.filter(x=>x.id!==id); renderAdminUsers(document.getElementById('mainView')); showToast(`${u.name} o'chirildi`,'warning'); });
+};
+
+window.addUserModal = () => {
+  const m=document.createElement('div');
+  m.style.cssText='position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px;';
+  m.innerHTML=`<div class="bg-white rounded-2xl p-6 max-w-sm w-full shadow-2xl">
+    <h3 class="font-black text-slate-900 mb-5">Yangi Foydalanuvchi</h3>
+    <div class="space-y-3">
+      <select id="nuRole" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none"><option value="student">Talaba</option><option value="teacher">O'qituvchi</option><option value="mentor">Mentor</option><option value="mudir">Kafedra Mudiri</option></select>
+      <input id="nuName" placeholder="To'liq ism" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-rose-400">
+      <input id="nuLogin" placeholder="Login" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-rose-400">
+      <input id="nuPass" type="password" placeholder="Parol" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-rose-400">
+    </div>
+    <div class="flex gap-3 mt-5">
+      <button onclick="saveNewUser()" class="flex-1 py-3 bg-rose-600 text-white font-bold rounded-xl hover:bg-rose-700 transition text-sm">Saqlash</button>
+      <button onclick="this.closest('div[style]').remove()" class="flex-1 py-3 bg-slate-100 text-slate-600 font-bold rounded-xl text-sm">Bekor</button>
+    </div>
+  </div>`;
+  document.body.appendChild(m);
+  m.onclick=e=>{ if(e.target===m) m.remove(); };
+  window.saveNewUser=()=>{
+    const n=document.getElementById('nuName').value.trim(); const l=document.getElementById('nuLogin').value.trim(); const p=document.getElementById('nuPass').value.trim(); const r=document.getElementById('nuRole').value;
+    if(!n||!l||!p){showToast('Barcha maydonlarni to\'ldiring','error');return;}
+    if(systemUsers.find(u=>u.login===l)){showToast('Bu login band!','error');return;}
+    systemUsers.push({id:nextUserId++,name:n,role:r,login:l,pass:p});
+    m.remove(); showToast(`${n} muvaffaqiyatli qo'shildi!`); renderAdminUsers(document.getElementById('mainView'));
+  };
+};
+
+window.editUserModal = (id) => {
+  const u=systemUsers.find(x=>x.id===id); if(!u) return;
+  const m=document.createElement('div');
+  m.style.cssText='position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px;';
+  m.innerHTML=`<div class="bg-white rounded-2xl p-6 max-w-sm w-full shadow-2xl">
+    <h3 class="font-black text-slate-900 mb-5">Tahrirlash: ${u.name}</h3>
+    <div class="space-y-3">
+      <input id="euName" value="${u.name}" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-blue-400">
+      <input id="euPass" type="text" value="${u.pass}" placeholder="Yangi parol" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-blue-400">
+      <select id="euRole" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none"><option value="student" ${u.role==='student'?'selected':''}>Talaba</option><option value="teacher" ${u.role==='teacher'?'selected':''}>O'qituvchi</option><option value="mentor" ${u.role==='mentor'?'selected':''}>Mentor</option><option value="mudir" ${u.role==='mudir'?'selected':''}>Mudir</option><option value="admin" ${u.role==='admin'?'selected':''}>Admin</option></select>
+    </div>
+    <div class="flex gap-3 mt-5">
+      <button onclick="saveEdit(${id})" class="flex-1 py-3 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition text-sm">Saqlash</button>
+      <button onclick="this.closest('div[style]').remove()" class="flex-1 py-3 bg-slate-100 text-slate-600 font-bold rounded-xl text-sm">Bekor</button>
+    </div>
+  </div>`;
+  document.body.appendChild(m);
+  m.onclick=e=>{ if(e.target===m) m.remove(); };
+  window.saveEdit=(uid)=>{ const uu=systemUsers.find(x=>x.id===uid); if(uu){uu.name=document.getElementById('euName').value; uu.pass=document.getElementById('euPass').value; uu.role=document.getElementById('euRole').value;} m.remove(); showToast('O\'zgartishlar saqlandi!'); renderAdminUsers(document.getElementById('mainView')); };
+};
+
+function renderAdminCompanies(view){
+  view.innerHTML=`
+  <div class="flex justify-between items-center mb-5">
+    <p class="text-sm text-slate-500">${companies.length} ta korxona</p>
+    <button onclick="addCompanyModal()" class="px-4 py-2.5 bg-emerald-600 text-white font-bold text-sm rounded-xl hover:bg-emerald-700 transition"><i class="fas fa-plus mr-2"></i>Qo'shish</button>
+  </div>
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+    <table class="w-full text-sm">
+      <thead class="bg-slate-50 text-xs text-slate-400 uppercase border-b border-slate-100">
+        <tr><th class="p-4 text-left">Korxona</th><th class="p-4 text-left">Manzil</th><th class="p-4 text-left">Kvota</th><th class="p-4 text-left">Doldirilganlik</th><th class="p-4 text-left">Amal</th></tr>
+      </thead>
+      <tbody>
+        ${companies.map(c=>`
+        <tr class="border-b border-slate-50 hover:bg-slate-50">
+          <td class="p-4 font-bold">${c.name}</td>
+          <td class="p-4 text-slate-500">${c.address}</td>
+          <td class="p-4 font-bold">${c.quota}</td>
+          <td class="p-4"><div class="flex items-center gap-2"><div class="w-20 bg-slate-100 rounded-full h-2"><div class="bg-blue-500 h-2 rounded-full" style="width:${Math.round(c.filled/c.quota*100)}%"></div></div><span class="text-xs">${c.filled}/${c.quota}</span></div></td>
+          <td class="p-4"><button onclick="deleteCompany(${c.id})" class="px-2 py-1.5 bg-red-50 text-red-500 hover:bg-red-100 rounded-lg text-xs font-bold"><i class="fas fa-trash"></i></button></td>
+        </tr>`).join('')}
+      </tbody>
+    </table>
+  </div>`;
+}
+
+window.deleteCompany = (id) => {
+  const c=companies.find(x=>x.id===id);
+  if(c) confirmModal(`"${c.name}"ni o'chirishni tasdiqlaysizmi?`,()=>{ companies=companies.filter(x=>x.id!==id); showToast(`${c.name} o'chirildi`,'warning'); renderPage('a_companies'); });
+};
+
+function renderAdminLogs(view){
+  const logs=[{time:'10:32',user:'Admin Adminov',action:'Yangi foydalanuvchi qo\'shdi',type:'success'},{time:'10:15',user:'Guli Hamrayeva',action:'Hisobot tasdiqladi',type:'success'},{time:'09:50',user:'Asilbek Abdullayev',action:'Kundalik yukladi',type:'info'},{time:'09:30',user:'Noma\'lum',action:'Parol xato kiritildi (3 marta)',type:'error'},{time:'09:00',user:'Admin Adminov',action:'Tizimga kirdi',type:'info'}];
+  const typeStyle={success:'text-emerald-600 bg-emerald-50',error:'text-red-600 bg-red-50',info:'text-blue-600 bg-blue-50',warning:'text-amber-600 bg-amber-50'};
+  view.innerHTML=`
+  <div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+    <div class="p-5 border-b border-slate-100 flex justify-between items-center">
+      <h3 class="font-black text-slate-900">Tizim Loglari</h3>
+      <span class="text-xs text-slate-400">${new Date().toLocaleDateString('uz-UZ')}</span>
+    </div>
+    <div class="divide-y divide-slate-50">
+      ${logs.map(l=>`
+      <div class="flex items-center gap-4 p-4 hover:bg-slate-50 transition">
+        <span class="text-xs font-mono text-slate-400 w-12 shrink-0">${l.time}</span>
+        <span class="px-2 py-1 rounded-lg text-xs font-bold ${typeStyle[l.type]||'text-slate-500 bg-slate-50'} w-20 text-center shrink-0">${l.type}</span>
+        <span class="text-sm font-bold text-slate-700 w-40 shrink-0">${l.user}</span>
+        <span class="text-sm text-slate-500">${l.action}</span>
+      </div>`).join('')}
+    </div>
+  </div>`;
+}
+
+function renderAdminSettings(view){
+  view.innerHTML=`
+  <div class="max-w-2xl mx-auto space-y-5">
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-5"><i class="fas fa-cog text-orange-500 mr-2"></i>Tizim Sozlamalari</h3>
+      <div class="space-y-4">
+        ${[{label:'Avtomatik bildirishnomalar',key:'notif'},{label:'GPS monitoring',key:'gps'},{label:'Hisobot eslatmalari',key:'remind'},{label:'Ikki bosqichli tasdiqlash',key:'2fa'}].map(s=>`
+        <div class="flex items-center justify-between p-4 bg-slate-50 rounded-xl">
+          <div><p class="font-bold text-slate-800 text-sm">${s.label}</p></div>
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input type="checkbox" checked class="sr-only peer" id="sw-${s.key}">
+            <div class="w-11 h-6 bg-slate-200 rounded-full peer peer-checked:bg-blue-600 peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all"></div>
+          </label>
+        </div>`).join('')}
+      </div>
+    </div>
+    <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+      <h3 class="font-black text-slate-900 mb-5"><i class="fas fa-palette text-violet-500 mr-2"></i>Interfeys</h3>
+      <div class="grid grid-cols-3 gap-3">
+        ${[{label:'Ko\'k',c:'bg-blue-600'},{label:'Yashil',c:'bg-emerald-600'},{label:'Binafsha',c:'bg-violet-600'}].map(t=>`
+        <button onclick="showToast('Rang o\'zgartirildi (Demo)','info')" class="p-4 bg-slate-50 rounded-xl border-2 border-transparent hover:border-slate-200 transition flex flex-col items-center gap-2"><div class="w-8 h-8 ${t.c} rounded-xl"></div><span class="text-xs font-bold text-slate-600">${t.label}</span></button>`).join('')}
+      </div>
+    </div>
+    <button onclick="showToast('Sozlamalar saqlandi!')" class="w-full py-3 bg-rose-600 hover:bg-rose-700 text-white font-bold rounded-xl transition">Saqlash</button>
+  </div>`;
+}
+
+// =============================================
+// GPS CHECK
+// =============================================
+window.checkGPS = () => {
+  const statusEl = document.getElementById('gpsStatus');
+  if(!statusEl) return;
+  statusEl.textContent = '📍 Joylashuv aniqlanmoqda...';
+  if(!navigator.geolocation){ statusEl.textContent='GPS qo\'llab-quvvatlanmaydi'; return; }
+  navigator.geolocation.getCurrentPosition(
+    (pos)=>{
+      const OFFICE={lat:41.3111,lon:69.2797};
+      const dist=Math.sqrt(Math.pow((pos.coords.latitude-OFFICE.lat)*111000,2)+Math.pow((pos.coords.longitude-OFFICE.lon)*111000*Math.cos(OFFICE.lat*Math.PI/180),2));
+      if(dist<500){ statusEl.innerHTML='<span class="text-emerald-600 font-bold">✓ Tasdiqlandi — siz korxonada siz!</span>'; showToast('Davomat muvaffaqiyatli belgilandi!'); }
+      else{ statusEl.innerHTML=`<span class="text-amber-600 font-bold">⚠ Korxonadan ${Math.round(dist)}m uzoqda</span>`; showToast(`Siz korxonadan ${Math.round(dist)}m uzoqdasiz`,'warning'); }
+    },
+    ()=>{ statusEl.textContent='GPS ruxsati rad etildi'; showToast('GPS ruxsati berilmadi','error'); },
+    {enableHighAccuracy:true,timeout:10000}
+  );
+};
+
+// navTo alias
+function navTo(pageId){ navClick(document.querySelector(`.nav-item[data-page="${pageId}"]`)||document.createElement('div'), pageId); }
+
+</script>
+<div id="toast-container"></div>
+</body>
+</html>
